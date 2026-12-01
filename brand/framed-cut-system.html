@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wexper Builds / Framed Cut System</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Manrope:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{--paper:#F6F1EA;--surface:#FFFFFF;--ink:#2A2230;--body:#57515E;--muted:#645D6B;--line:#DED5D0;--copper:#96523C;--stone:#EADFD8}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--body);font:400 16px/1.6 'Manrope',sans-serif;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:1200px;margin:auto;padding:56px 24px 96px}
+  .eyebrow{font:500 12px/1.4 'IBM Plex Mono',monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+  h1{font:600 clamp(36px,5vw,56px)/1.05 'Outfit',sans-serif;letter-spacing:-.045em;color:var(--ink);margin:12px 0 14px}
+  .intro{max-width:72ch;font-size:17px}
+  h2{font:600 24px/1.2 'Outfit',sans-serif;letter-spacing:-.03em;color:var(--ink);margin:56px 0 20px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(330px,1fr));gap:18px}
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:26px;min-height:360px}
+  .tag{font:500 11px/1.4 'IBM Plex Mono',monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--copper);margin-bottom:14px}
+  .card h3{font:600 21px/1.2 'Outfit',sans-serif;letter-spacing:-.03em;color:var(--ink);margin:0 0 16px}
+  .stage{min-height:112px;display:flex;align-items:center;gap:22px;flex-wrap:wrap;padding-bottom:18px;border-bottom:1px solid var(--line)}
+  .card p{font-size:13px;margin-top:14px}
+  .swatch{width:100%;height:36px;border-radius:4px;border:1px solid rgba(0,0,0,.08);margin-bottom:6px}
+  .chip{font:500 10px/1.4 'IBM Plex Mono',monospace;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+  .palette{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+  .palette svg{flex:none}
+  .note{margin-top:48px;padding:24px;background:var(--stone);border-radius:8px;font-size:14px}
+  .lockup{font:600 17px/1 'Outfit',sans-serif;letter-spacing:-.04em;color:var(--ink)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="eyebrow">Wexper Builds / Framed Cut</div>
+  <h1>The Framed Cut, refined.</h1>
+  <p class="intro">Five structural variations of the mark you liked, followed by five colour directions. Every mark stays on the same 24 unit grid with the same two chamfered planes. No letter pair, mascot, gradient or effect.</p>
+
+  <h2>Structural variations</h2>
+  <div class="grid">
+
+    <div class="card">
+      <div class="tag">V1 / Classic</div><h3>The original Framed Cut</h3>
+      <div class="stage">
+        <svg viewBox="0 0 24 24" width="96" height="96" aria-label="Classic Framed Cut"><rect x="1" y="1" width="22" height="22" rx="2" fill="#F6F1EA" stroke="#2A2230" stroke-width="1"/><path d="M5 5H8V19H5V8Z" fill="#2A2230"/><path d="M10 14H19V17L16 19H10Z" fill="#2A2230"/></svg>
+        <svg viewBox="0 0 24 24" width="32" height="32" aria-label="Classic favicon"><rect x="1" y="1" width="22" height="22" rx="2" fill="#F6F1EA" stroke="#2A2230" stroke-width="1"/><path d="M5 5H8V19H5V8Z" fill="#2A2230"/><path d="M10 14H19V17L16 19H10Z" fill="#2A2230"/></svg>
+      </div>
+      <p>Thin frame, soft corner, two planes inside. The cleanest and most balanced version.</p>
+    </div>
+
+    <div class="card">
+      <div class="tag">V2 / Bold frame</div><h3>The heavier standard</h3>
+      <div class="stage">
+        <svg viewBox="0 0 24 24" width="96" height="96" aria-label="Bold Framed Cut"><rect x="1" y="1" width="22" height="22" rx="2" fill="#F6F1EA" stroke="#2A2230" stroke-width="2"/><path d="M5 5H8V19H5V8Z" fill="#2A2230"/><path d="M10 14H19V17L16 19H10Z" fill="#2A2230"/></svg>
+        <svg viewBox="0 0 24 24" width="32" height="32" aria-label="Bold favicon"><rect x="1" y="1" width="22" height="22" rx="2" fill="#F6F1EA" stroke="#2A2230" stroke-width="2"/><path d="M5 5H8V19H5V8Z" fill="#2A2230"/><path d="M10 14H19V17L16 19H10Z" fill="#2A2230"/></svg>
+      </div>
+      <p>A two-unit frame gives the seal more weight. Stronger in print and on documents.</p>
+    </div>
+
+    <div class="card">
+      <div class="tag">V3 / Notched frame</div><h3>The open corner</h3>
+      <div class="stage">
+        <svg viewBox="0 0 24 24" width="96" height="96" aria-label="Notched Framed Cut"><path d="M1 1H14L23 10V23H1Z" fill="#F6F1EA" stroke="#2A2230" stroke-width="1"/><path d="M5 5H8V19H5V8Z" fill="#2A2230"/><path d="M10 14H18V17L16 19H10Z" fill="#2A2230"/></svg>
+        <svg viewBox="0 0 24 24" width="32" height="32" aria-label="Notched favicon"><path d="M1 1H14L23 10V23H1Z" fill="#F6F1EA" stroke="#2A2230" stroke-width="1"/><path d="M5 5H8V19H5V8Z" fill="#2A2230"/><path d="M10 14H18V17L16 19H10Z" fill="#2A2230"/></svg>
+      </div>
+      <p>The frame has the same diagonal language as the planes. The clipped corner leaves room for the clinic.</p>
+    </div>
+
+    <div class="card">
+      <div class="tag">V4 / Reversed</div><h3>The dark seal</h3>
+      <div class="stage">
+        <svg viewBox="0 0 24 24" width="96" height="96" aria-label="Reversed Framed Cut"><rect x="1" y="1" width="22" height="22" rx="2" fill="#2A2230" stroke="#2A2230" stroke-width="1"/><path d="M5 5H8V19H5V8Z" fill="#F6F1EA"/><path d="M10 14H19V17L16 19H10Z" fill="#F6F1EA"/></svg>
+        <svg viewBox="0 0 24 24" width="32" height="32" aria-label="Reversed favicon"><rect x="1" y="1" width="22" height="22" rx="2" fill="#2A2230"/><path d="M5 5H8V19H5V8Z" fill="#F6F1EA"/><path d="M10 14H19V17L16 19H10Z" fill="#F6F1EA"/></svg>
+      </div>
+      <p>Ink field with cream planes. Made for dark headers, footers and reports.</p>
+    </div>
+
+    <div class="card">
+      <div class="tag">V5 / Nested</div><h3>The room within</h3>
+      <div class="stage">
+        <svg viewBox="0 0 24 24" width="96" height="96" aria-label="Nested Framed Cut"><rect x="1" y="1" width="22" height="22" rx="2" fill="#F6F1EA" stroke="#2A2230" stroke-width="1"/><path d="M5 5H8V19H5V8Z" fill="#2A2230"/><path d="M10 14H19V17L16 19H10Z" fill="#2A2230"/><rect x="10" y="6" width="6" height="5" fill="#F6F1EA" stroke="#2A2230" stroke-width="1"/></svg>
+        <svg viewBox="0 0 24 24" width="32" height="32" aria-label="Nested favicon"><rect x="1" y="1" width="22" height="22" rx="2" fill="#F6F1EA" stroke="#2A2230" stroke-width="1"/><path d="M5 5H8V19H5V8Z" fill="#2A2230"/><path d="M10 14H19V17L16 19H10Z" fill="#2A2230"/><rect x="10" y="6" width="6" height="5" fill="#F6F1EA" stroke="#2A2230" stroke-width="1"/></svg>
+      </div>
+      <p>A small outlined volume sits in the open space. The studio builds the structure; the clinic occupies it.</p>
+    </div>
+
+  </div>
+
+  <h2>Colour directions</h2>
+  <div class="grid">
+
+    <div class="card">
+      <div class="tag">C1 / Aubergine</div><h3>Clinical calm</h3>
+      <div class="palette">
+        <svg viewBox="0 0 24 24" width="80" height="80" aria-label="Aubergine palette mark"><rect x="1" y="1" width="22" height="22" rx="2" fill="#F6F1EA" stroke="#2A2230" stroke-width="1"/><path d="M5 5H8V19H5V8Z" fill="#2A2230"/><path d="M10 14H19V17L16 19H10Z" fill="#2A2230"/></svg>
+        <div><div class="swatch" style="background:#2A2230"></div><span class="chip">Ink 2A2230</span><div class="swatch" style="background:#F6F1EA"></div><span class="chip">Cream F6F1EA</span><div class="swatch" style="background:#96523C"></div><span class="chip">Copper 96523C</span></div>
+      </div>
+      <p>The current direction. Mature, quiet and distinct from tech black. Copper is used only for dividers and indices.</p>
+    </div>
+
+    <div class="card">
+      <div class="tag">C2 / Forest</div><h3>Natural clinical</h3>
+      <div class="palette">
+        <svg viewBox="0 0 24 24" width="80" height="80" aria-label="Forest palette mark"><rect x="1" y="1" width="22" height="22" rx="2" fill="#F5F1E6" stroke="#1E2A24" stroke-width="1"/><path d="M5 5H8V19H5V8Z" fill="#1E2A24"/><path d="M10 14H19V17L16 19H10Z" fill="#1E2A24"/></svg>
+        <div><div class="swatch" style="background:#1E2A24"></div><span class="chip">Ink 1E2A24</span><div class="swatch" style="background:#F5F1E6"></div><span class="chip">Ivory F5F1E6</span><div class="swatch" style="background:#4F6B5B"></div><span class="chip">Sage 4F6B5B</span></div>
+      </div>
+      <p>Deep forest ink reads clinical and grounded. Sage gives a quiet verified accent without becoming a status dot.</p>
+    </div>
+
+    <div class="card">
+      <div class="tag">C3 / Slate</div><h3>Medical trust</h3>
+      <div class="palette">
+        <svg viewBox="0 0 24 24" width="80" height="80" aria-label="Slate palette mark"><rect x="1" y="1" width="22" height="22" rx="2" fill="#F4F1EC" stroke="#1E2A3A" stroke-width="1"/><path d="M5 5H8V19H5V8Z" fill="#1E2A3A"/><path d="M10 14H19V17L16 19H10Z" fill="#1E2A3A"/></svg>
+        <div><div class="swatch" style="background:#1E2A3A"></div><span class="chip">Ink 1E2A3A</span><div class="swatch" style="background:#F4F1EC"></div><span class="chip">Bone F4F1EC</span><div class="swatch" style="background:#5B6B7A"></div><span class="chip">Steel 5B6B7A</span></div>
+      </div>
+      <p>Slate navy is the familiar language of medical trust. The safest choice with conservative clinic owners.</p>
+    </div>
+
+    <div class="card">
+      <div class="tag">C4 / Blush</div><h3>Boutique warmth</h3>
+      <div class="palette">
+        <svg viewBox="0 0 24 24" width="80" height="80" aria-label="Blush palette mark"><rect x="1" y="1" width="22" height="22" rx="2" fill="#F3E8E1" stroke="#2B2320" stroke-width="1"/><path d="M5 5H8V19H5V8Z" fill="#2B2320"/><path d="M10 14H19V17L16 19H10Z" fill="#2B2320"/></svg>
+        <div><div class="swatch" style="background:#2B2320"></div><span class="chip">Ink 2B2320</span><div class="swatch" style="background:#F3E8E1"></div><span class="chip">Blush F3E8E1</span><div class="swatch" style="background:#A85A3F"></div><span class="chip">Terra A85A3F</span></div>
+      </div>
+      <p>Warm blush stone brings the aesthetic world closer. Espresso ink keeps it professional rather than soft.</p>
+    </div>
+
+    <div class="card">
+      <div class="tag">C5 / Paper</div><h3>Minimal editorial</h3>
+      <div class="palette">
+        <svg viewBox="0 0 24 24" width="80" height="80" aria-label="Paper palette mark"><rect x="1" y="1" width="22" height="22" rx="2" fill="#FAFAF8" stroke="#181818" stroke-width="1"/><path d="M5 5H8V19H5V8Z" fill="#181818"/><path d="M10 14H19V17L16 19H10Z" fill="#181818"/></svg>
+        <div><div class="swatch" style="background:#181818"></div><span class="chip">Ink 181818</span><div class="swatch" style="background:#FAFAF8"></div><span class="chip">Paper FAFAF8</span><div class="swatch" style="background:#A15A3E"></div><span class="chip">Copper A15A3E</span></div>
+      </div>
+      <p>Near-black on near-white with one copper line. The most restrained, closest to a pure editorial studio.</p>
+    </div>
+
+    <div class="card">
+      <div class="tag">C6 / Reversed pair</div><h3>Dark companion</h3>
+      <div class="palette">
+        <svg viewBox="0 0 24 24" width="80" height="80" aria-label="Reversed palette mark"><rect x="1" y="1" width="22" height="22" rx="2" fill="#2A2230"/><path d="M5 5H8V19H5V8Z" fill="#F6F1EA"/><path d="M10 14H19V17L16 19H10Z" fill="#F6F1EA"/></svg>
+        <div><div class="swatch" style="background:#2A2230"></div><span class="chip">Field 2A2230</span><div class="swatch" style="background:#F6F1EA"></div><span class="chip">Mark F6F1EA</span></div>
+      </div>
+      <p>The same identity reversed. Use it on dark navigation, reports and footer panels.</p>
+    </div>
+
+  </div>
+
+  <div class="note">Colour research: clinic identities use calm, credible colour with one warm accent. Deep aubergine reads mature, forest green reads natural and clinical, slate navy reads medically trusted, blush stone reads boutique, and near-black on paper reads editorial. Each direction keeps the mark geometry identical.</div>
+</div>
+</body>
+</html>
