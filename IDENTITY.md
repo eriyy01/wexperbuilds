@@ -1,44 +1,32 @@
 # IDENTITY.md - Meaning and intent
 
-## The chosen mark: The Framed Cut
+## The chosen mark: The Original Refined
 
-One rounded-square frame, two chamfered planes, one shared baseline. Structure was locked before color. Full geometry is in `FRAMED_CUT_STRUCTURE.md`.
+Two solid bars on a 24 unit grid. No frame, no chamfer, no effect.
 
-- Frame: `x 1, y 1, 22 by 22, radius 2, stroke 1`
-- Tall plane: `M8 5H11V19H5V8Z`
-- Lower plane: `M13 13H21V16L18 19H13Z`
+- Tall bar: `x 3, y 2, width 6, height 20`
+- Lower bar: `x 11, y 14, width 10, height 8`
+- Reveal: 2 units
+- Shared baseline: y 22
 - Ink: `#2B2320`
 - Paper: `#F3E8E1`
 
 ## Meaning
 
-**The frame, the standard.** A defined boundary around the work. The studio holds a clear standard for every page it ships.
+**Tall bar, the founder.** One person audits, designs, builds and hands over. The bar does not bend or branch.
 
-**The tall plane, the founder.** One person audits, designs, builds and hands over. The clipped top corner is the cut through agency noise.
+**Lower bar, the build.** A grounded page on the same baseline. The build rests on the same standard as the advice behind it.
 
-**The lower plane, the build.** A grounded form on the same baseline. The clipped lower corner is the moment the work is released.
-
-**The reveal, the clinic.** Two units sit empty between the planes. The studio prepares the structure, then steps back so the practitioner, credentials and booking route lead.
-
-**Opposite chamfers, direction.** The cuts face across the reveal and imply movement from discovery to launch without an arrow.
+**Two-unit reveal, the clinic.** The space is deliberately empty. The studio prepares the structure, then steps back so the practitioner, credentials and booking route lead.
 
 ## Wordmark
 
-`Wexper Builds` is set in Outfit SemiBold with tight tracking. Both words carry equal weight: the founder and the work. Nothing is enclosed in a badge or shape.
+`Wexper Builds` in Outfit SemiBold at 16px with tight tracking. Both words carry equal weight: the founder and the work.
 
 ## Colour intent
 
-- Ink `#2B2320`: espresso, warm and professional, closer to clinic interiors than tech black.
-- Paper `#F3E8E1`: blush stone, chosen for UK aesthetic warmth without becoming pink or decorative.
-- Accent `#9A5138`: terracotta, used only for dividers, indices and controls.
-- Body `#4E453F` and muted `#6B625C`: readable warmth with AA contrast.
-
-## Typography intent
-
-- Outfit: geometric display with soft terminals.
-- Manrope: humanist body copy.
-- IBM Plex Mono: labels and indices only.
+Ink `#2B2320` is warm espresso, closer to clinic interiors than tech black. Paper `#F3E8E1` is blush stone. Accent `#9A5138` is terracotta, used only for dividers, indices and controls. Body `#4E453F` and muted `#6B625C` hold AA contrast.
 
 ## Rules
 
-Keep one frame width of clear space. Never rotate, crop, outline or add effects. Use paper on ink for the reversed version. Never place text inside the mark. Never fill the reveal.
+Keep one bar width of clear space. Never crop, outline, rotate or add effects. Use paper on ink for the reversed version. Never fill the reveal.

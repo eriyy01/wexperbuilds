@@ -43,9 +43,8 @@ fs.writeFileSync(path.join(outDir, 'index.html'), html, 'utf8');
 
 const favicon = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" role="img" aria-label="Wexper Builds mark">
 <rect width="24" height="24" rx="4" fill="#F3E8E1"/>
-<rect x="1" y="1" width="22" height="22" rx="2" fill="none" stroke="#2B2320" stroke-width="1"/>
-<path d="M8 5H11V19H5V8Z" fill="#2B2320"/>
-<path d="M13 13H21V16L18 19H13Z" fill="#2B2320"/>
+<rect x="3" y="2" width="6" height="20" fill="#2B2320"/>
+<rect x="11" y="14" width="10" height="8" fill="#2B2320"/>
 </svg>
 `;
 fs.writeFileSync(path.join(outDir, 'favicon.svg'), favicon, 'utf8');

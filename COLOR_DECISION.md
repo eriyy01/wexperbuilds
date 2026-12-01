@@ -21,8 +21,8 @@ Aesthetic clinic branding needs professional warmth. Blush stone brings the aest
 
 ## Applied to
 
-- `brand/framed-cut-mark.svg`, `framed-cut-lockup.svg`, `framed-cut-favicon.svg`
-- `brand/framed-cut-design.html`
+- `brand/wexper-builds-mark.svg`, `wexper-builds-lockup.svg`, `wexper-builds-favicon.svg`
+- `design/openpencil-final-four.png`
 - `design/frames.html` tokens, header mark and generated site
 - `tools/build-site.mjs` favicon
 - `tools/make-touch-icon.mjs` 180px touch icon

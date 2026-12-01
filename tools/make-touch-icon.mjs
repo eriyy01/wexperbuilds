@@ -16,10 +16,9 @@ for (let y = 0; y < size; y++) {
     const i = row + 1 + x * 4;
     let px = bg;
     const gx = x / scale, gy = y / scale;
-    const inFrame = gx >= 1 && gx < 23 && gy >= 1 && gy < 23 && !(gx > 2 && gx < 22 && gy > 2 && gy < 22);
-    const inTall = gx >= 5 && gx < 11 && gy >= 5 && gy < 19 && (gy >= 8 || gx >= 13 - gy);
-    const inLow = gx >= 13 && gx < 21 && gy >= 13 && gy < 19 && (gy <= 16 || gx <= 21 - (gy - 16));
-    if (inFrame || inTall || inLow) px = ink;
+    const inTall = gx >= 3 && gx < 9 && gy >= 2 && gy < 22;
+    const inLow = gx >= 11 && gx < 21 && gy >= 14 && gy < 22;
+    if (inTall || inLow) px = ink;
     const cx = x < radius ? radius : x > size - radius ? size - radius : x;
     const cy = y < radius ? radius : y > size - radius ? size - radius : y;
     const dx = x - cx, dy = y - cy;
