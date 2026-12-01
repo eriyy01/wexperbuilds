@@ -1,58 +1,60 @@
 # IDENTITY.md - Meaning and intent
 
-## The idea
+## The concept: The Sequence
 
-Wexper Builds is a founder-led web studio for UK aesthetic clinics. The identity does not picture a website, a needle or a clinic room. It pictures a threshold: the point where a patient stops searching and starts booking.
+Wexper Builds is a founder-led web studio for UK aesthetic clinics. The new mark describes the work itself: three stages, one standard, a clear finish.
 
-The mark is built from two planes on a 24 unit grid. They share a baseline but do not touch.
+The mark is three horizontal planes on a 24 unit grid. Every plane finishes on the same right edge.
 
-- Tall plane: x 3, y 2, width 6, height 20
-- Lower plane: x 11, y 14, width 10, height 8
-- Reveal between them: 2 units
-- Ink: `#17211D`
-- Paper: `#F4F0E8`
+- Top plane: x 3, y 2, width 18, height 4
+- Middle plane: x 7, y 10, width 14, height 4
+- Lower plane: x 11, y 18, width 10, height 4
+- Ink: `#2A2230`
+- Cream: `#F6F1EA`
 
-## What each part means
+## What each plane means
 
-**Tall plane, the founder.** A single unbroken vertical bar. The work is direct: one person audits, designs, builds and hands over. There is no account layer and no passing the work down a chain. The bar is steady because the service is steady.
+**Top plane, the audit.** The widest bar. Discovery starts open. We look at the whole mobile journey, the booking route and the clinic stack before deciding what to change.
 
-**Lower plane, the build.** A grounded horizontal bar on the same baseline. The page that gets built sits on the same standard as the advice behind it. It is wide enough to hold a patient journey, not decorative enough to become a template.
+**Middle plane, the preview.** The scope narrows. One working treatment page becomes the focus, built around the clinic's branding, practitioner credentials and reviews.
 
-**The reveal, the clinic.** The two-unit gap is deliberately empty. The studio builds the structure then steps back so the clinic's practitioner, credentials, reviews and booking route lead. The mark does not claim the clinic's space.
+**Lower plane, the launch.** The shortest bar. The finished build is precise, connected to the existing booking system and handed over cleanly.
 
-**Shared baseline, the standard.** Both planes finish at the same y coordinate. Strategy and delivery end at the same place. Nothing is left floating.
+**Shared right edge, one standard.** Every stage finishes at the same point. The audit, the preview and the launch are measured against the same outcome: a booked consultation.
 
-**Open upper right, the step through.** The form leaves the corner open. It reads as an invitation to move from search to consultation, which is the entire job of the service.
+**Stepped left edge, refinement.** The work narrows as it progresses. Nothing is added for decoration. Each stage removes noise.
+
+**Equal gaps, calm pace.** The spacing between planes is constant. The studio works in a steady sequence, not in bursts or sales pressure.
 
 ## Why it is not a letter
 
-A letterform would tie the mark to language and invite misreading at small sizes. Two planes are universal, measurable and stable. At 16px the mark still separates into two distinct blocks with a visible reveal. At 96px it becomes an architectural detail.
+A letterform would tie the brand to language and fail at small sizes. Three planes are measurable, universal and stable. At 16px the mark reads as three distinct bars. At 96px it becomes a precise architectural detail.
 
 ## Wordmark
 
-`Wexper Builds` is set in Bricolage Grotesque SemiBold with tight tracking. The two words carry equal weight because the brand is both the person and the work. Nothing is enclosed in a badge or shape. The mark and wordmark sit on the optical centre, not the mathematical one.
+`Wexper Builds` is set in Outfit SemiBold with tight tracking. Both words carry equal weight: the founder and the work. The mark and wordmark align optically, not mathematically.
 
 ## Colour intent
 
-- Olive ink `#17211D`: clinical calm and British restraint. Not tech black.
-- Warm paper `#F4F0E8`: skin, stone and clinic interiors. Not cold grey.
-- Clay `#9A4E30`: the founder's judgement, used at divider ends, step numbers and controls. One precise accent, never a fill.
-- Sage `#3D5C4F`: reserved for interface proof markers, never inside the logo.
-- Body `#4C554E` and muted `#5A635B`: readable warmth with AA contrast.
+- Ink `#2A2230`: deep aubergine, chosen over tech black. Clinical calm with a boutique edge.
+- Cream `#F6F1EA`: warm paper, closer to clinic interiors and skin than cold grey.
+- Copper `#96523C`: the founder's judgement, used at divider ends, indices and controls. One accent, never a fill.
+- Blush stone `#EADFD8`: quiet surfaces for showcase areas.
+- Body `#57515E` and muted `#645D6B`: readable warmth with AA contrast.
 
 ## Typography intent
 
-- Bricolage Grotesque: display character with engineered edges, so the brand feels made rather than generated.
-- DM Sans: quiet body copy that never competes with the display.
-- IBM Plex Mono: measurement and structure. Used for labels and indices only.
+- Outfit: geometric display with soft terminals. Confident without shouting.
+- Manrope: humanist body copy with clear shapes at small sizes.
+- IBM Plex Mono: labels and indices, used only where measurement matters.
 
 ## Research references
 
-- D.A.D: scale, asymmetric composition and restraint. The giant wordmark shows how much confidence type alone can carry.
-- Two26: colour confidence and the refusal to hide behind a template. The mark here borrows that certainty but keeps a clinic's calm.
-- Architecture studio identities from Dribbble and Behance: geometry, balance, negative space and strategy-led systems.
-- Linear and Vercel: disciplined systems where a small mark and a large type scale do the work.
+- D.A.D: typographic scale and asymmetric restraint.
+- Two26: colour confidence and refusal to hide behind a template.
+- Architecture identity work on Dribbble and Behance: geometry, balance, negative space and strategy-led systems.
+- Linear and Vercel: disciplined systems where a small mark and a large type scale carry the brand.
 
 ## Rules
 
-Keep one bar width of clear space. Never rotate, crop, outline or add effects. Use paper on ink for the reversed version. Never put text inside the mark. Never replace the reveal with a connecting line.
+Keep one bar height of clear space on every side. Never rotate, crop, outline or add effects. Use cream on ink for the reversed version. Never place text inside the mark. Never replace the equal gaps with a connecting line.

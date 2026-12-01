@@ -3,8 +3,8 @@ import path from 'node:path';
 import zlib from 'node:zlib';
 
 const size = 180;
-const bg = [244, 240, 232, 255];
-const ink = [23, 33, 29, 255];
+const bg = [246, 241, 234, 255];
+const ink = [42, 34, 48, 255];
 const radius = 30;
 const scale = size / 24;
 
@@ -15,9 +15,10 @@ for (let y = 0; y < size; y++) {
   for (let x = 0; x < size; x++) {
     const i = row + 1 + x * 4;
     let px = bg;
-    const inRectA = x >= 3 * scale && x < 9 * scale && y >= 2 * scale && y < 22 * scale;
-    const inRectB = x >= 11 * scale && x < 21 * scale && y >= 14 * scale && y < 22 * scale;
-    if (inRectA || inRectB) px = ink;
+    const inRectA = x >= 3 * scale && x < 21 * scale && y >= 2 * scale && y < 6 * scale;
+    const inRectB = x >= 7 * scale && x < 21 * scale && y >= 10 * scale && y < 14 * scale;
+    const inRectC = x >= 11 * scale && x < 21 * scale && y >= 18 * scale && y < 22 * scale;
+    if (inRectA || inRectB || inRectC) px = ink;
     const cx = x < radius ? radius : x > size - radius ? size - radius : x;
     const cy = y < radius ? radius : y > size - radius ? size - radius : y;
     const dx = x - cx, dy = y - cy;

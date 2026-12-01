@@ -26,7 +26,7 @@ const html = `<!doctype html>
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=DM+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Manrope:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
 ${css}
 </style>
@@ -42,9 +42,10 @@ fs.mkdirSync(outDir, { recursive: true });
 fs.writeFileSync(path.join(outDir, 'index.html'), html, 'utf8');
 
 const favicon = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" role="img" aria-label="Wexper Builds mark">
-<rect width="24" height="24" rx="4" fill="#F4F0E8"/>
-<rect x="3" y="2" width="6" height="20" fill="#17211D"/>
-<rect x="11" y="14" width="10" height="8" fill="#17211D"/>
+<rect width="24" height="24" rx="4" fill="#F6F1EA"/>
+<rect x="3" y="2" width="18" height="4" fill="#2A2230"/>
+<rect x="7" y="10" width="14" height="4" fill="#2A2230"/>
+<rect x="11" y="18" width="10" height="4" fill="#2A2230"/>
 </svg>
 `;
 fs.writeFileSync(path.join(outDir, 'favicon.svg'), favicon, 'utf8');
