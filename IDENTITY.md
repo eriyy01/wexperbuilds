@@ -1,60 +1,51 @@
 # IDENTITY.md - Meaning and intent
 
-## The concept: The Sequence
+## The chosen mark: The Cut Through
 
-Wexper Builds is a founder-led web studio for UK aesthetic clinics. The new mark describes the work itself: three stages, one standard, a clear finish.
+The final mark returns to the two-plane idea and refines it with opposite diagonal cuts. It was chosen from four explorations because it stays crafted at 96px and still reads at 16px.
 
-The mark is three horizontal planes on a 24 unit grid. Every plane finishes on the same right edge.
-
-- Top plane: x 3, y 2, width 18, height 4
-- Middle plane: x 7, y 10, width 14, height 4
-- Lower plane: x 11, y 18, width 10, height 4
+- Tall plane: `M6 2H9V22H3V6Z`
+- Lower plane: `M11 14H21V19L17 22H11Z`
 - Ink: `#2A2230`
 - Cream: `#F6F1EA`
 
-## What each plane means
+## Meaning
 
-**Top plane, the audit.** The widest bar. Discovery starts open. We look at the whole mobile journey, the booking route and the clinic stack before deciding what to change.
+**Tall plane, the founder.** A single vertical form. One person audits, designs, builds and hands over. The clipped top corner is the cut through agency noise: direct, not layered.
 
-**Middle plane, the preview.** The scope narrows. One working treatment page becomes the focus, built around the clinic's branding, practitioner credentials and reviews.
+**Lower plane, the build.** A grounded horizontal form on the same baseline. The page that gets built rests on the same standard as the advice behind it. Its clipped lower corner is the moment the work is released to the clinic.
 
-**Lower plane, the launch.** The shortest bar. The finished build is precise, connected to the existing booking system and handed over cleanly.
+**Two-unit reveal, the clinic.** The space between the planes is deliberately empty. The studio prepares the structure, then steps back so the practitioner, reviews and booking route lead.
 
-**Shared right edge, one standard.** Every stage finishes at the same point. The audit, the preview and the launch are measured against the same outcome: a booked consultation.
+**Shared baseline, one standard.** Both planes finish at y 22. Strategy and delivery end in the same place.
 
-**Stepped left edge, refinement.** The work narrows as it progresses. Nothing is added for decoration. Each stage removes noise.
+**Opposite diagonals, direction.** The cut at the top left and the cut at the bottom right face across the reveal. Together they imply a line from discovery to launch without drawing an arrow.
 
-**Equal gaps, calm pace.** The spacing between planes is constant. The studio works in a steady sequence, not in bursts or sales pressure.
+## Why not a letter
 
-## Why it is not a letter
-
-A letterform would tie the brand to language and fail at small sizes. Three planes are measurable, universal and stable. At 16px the mark reads as three distinct bars. At 96px it becomes a precise architectural detail.
+A letterform would fail at favicon size and tie the brand to language. Two planes with precise cuts are universal, measurable and stable. At 16px the mark separates into two distinct blocks with a visible reveal.
 
 ## Wordmark
 
-`Wexper Builds` is set in Outfit SemiBold with tight tracking. Both words carry equal weight: the founder and the work. The mark and wordmark align optically, not mathematically.
+`Wexper Builds` is set in Outfit SemiBold with tight tracking. Both words carry equal weight: the founder and the work. Nothing is enclosed in a badge or shape.
 
 ## Colour intent
 
-- Ink `#2A2230`: deep aubergine, chosen over tech black. Clinical calm with a boutique edge.
-- Cream `#F6F1EA`: warm paper, closer to clinic interiors and skin than cold grey.
-- Copper `#96523C`: the founder's judgement, used at divider ends, indices and controls. One accent, never a fill.
-- Blush stone `#EADFD8`: quiet surfaces for showcase areas.
+- Ink `#2A2230`: clinical calm with a boutique edge, not tech black.
+- Cream `#F6F1EA`: warm paper, closer to clinic interiors than cold grey.
+- Copper `#96523C`: the founder's judgement, used in the site only for indices and dividers.
 - Body `#57515E` and muted `#645D6B`: readable warmth with AA contrast.
 
 ## Typography intent
 
-- Outfit: geometric display with soft terminals. Confident without shouting.
-- Manrope: humanist body copy with clear shapes at small sizes.
-- IBM Plex Mono: labels and indices, used only where measurement matters.
+- Outfit: geometric display with soft terminals.
+- Manrope: humanist body copy.
+- IBM Plex Mono: labels and indices only.
 
-## Research references
+## Research and decision
 
-- D.A.D: typographic scale and asymmetric restraint.
-- Two26: colour confidence and refusal to hide behind a template.
-- Architecture identity work on Dribbble and Behance: geometry, balance, negative space and strategy-led systems.
-- Linear and Vercel: disciplined systems where a small mark and a large type scale carry the brand.
+The study covered negative-space logo principles, architecture studio identities on Dribbble and Behance, and the two reference sites D.A.D and Two26. The consistent lesson: the hidden or negative shape must connect to the business, and restraint beats decoration. Four two-plane refinements were prototyped in `brand/logo-explorations.html` and reviewed at 16, 48 and 96px. The chamfered version was chosen.
 
 ## Rules
 
-Keep one bar height of clear space on every side. Never rotate, crop, outline or add effects. Use cream on ink for the reversed version. Never place text inside the mark. Never replace the equal gaps with a connecting line.
+Keep one bar height of clear space. Never rotate, crop, outline or add effects. Use cream on ink for the reversed version. Never place text inside the mark. Never fill the reveal.

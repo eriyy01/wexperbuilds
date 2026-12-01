@@ -2,6 +2,8 @@
 
 A deliberate replacement of the olive and clay two-plane identity with a new concept, palette and typographic voice.
 
+The colour and typography decisions below remain current. The three-plane mark was later replaced by the refined two-plane "Cut Through" mark documented in `MARK_DECISION.md` and `IDENTITY.md`.
+
 ## New concept: The Sequence
 
 Three horizontal planes replace the two-plane threshold. Each plane is shorter than the one above it, and all three finish on the same right edge.

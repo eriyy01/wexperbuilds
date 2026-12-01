@@ -15,10 +15,10 @@ for (let y = 0; y < size; y++) {
   for (let x = 0; x < size; x++) {
     const i = row + 1 + x * 4;
     let px = bg;
-    const inRectA = x >= 3 * scale && x < 21 * scale && y >= 2 * scale && y < 6 * scale;
-    const inRectB = x >= 7 * scale && x < 21 * scale && y >= 10 * scale && y < 14 * scale;
-    const inRectC = x >= 11 * scale && x < 21 * scale && y >= 18 * scale && y < 22 * scale;
-    if (inRectA || inRectB || inRectC) px = ink;
+    const gx = x / scale, gy = y / scale;
+    const inTall = gx >= 3 && gx < 9 && gy >= 2 && gy < 22 && (gy >= 6 || gx >= 8 - gy);
+    const inLow = gx >= 11 && gx < 21 && gy >= 14 && gy < 22 && (gy <= 19 || gx <= 21 - ((gy - 19) * 4) / 3);
+    if (inTall || inLow) px = ink;
     const cx = x < radius ? radius : x > size - radius ? size - radius : x;
     const cy = y < radius ? radius : y > size - radius ? size - radius : y;
     const dx = x - cx, dy = y - cy;
