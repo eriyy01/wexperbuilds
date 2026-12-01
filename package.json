@@ -9,8 +9,5 @@
     "dev": "node tools/serve.mjs",
     "build": "node tools/build-site.mjs",
     "preview": "node tools/serve.mjs"
-  },
-  "dependencies": {
-    "astro": "^7.4.13"
   }
 }
