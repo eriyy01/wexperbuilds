@@ -10,7 +10,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root {
     --color-page:#FAFAFA; --color-surface:#FFFFFF; --color-subtle:#F4F4F5;
@@ -19,12 +19,13 @@
     --color-action:#111111; --color-action-hover:#27272A;
     --font-sans:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;
     --font-mono:'JetBrains Mono',ui-monospace,SFMono-Regular,monospace;
+    --font-display:'Playfair Display',Georgia,serif;
     --text-display:clamp(34px,5vw,56px); --text-h2:clamp(28px,2.6vw,32px);
-    --text-h3:17px; --text-body:16px; --text-label:11px; --text-small:12px;
+    --text-h3:17px; --text-body:17px; --text-label:11px; --text-small:12px;
     --space-1:4px; --space-2:8px; --space-3:12px; --space-4:16px; --space-6:24px;
     --space-8:32px; --space-10:40px; --space-12:48px; --space-16:64px;
-    --section-y:clamp(64px,7vw,96px); --container:1040px;
-    --color-green:#16A34A; --color-hover:#A1A1AA;
+    --section-y:clamp(56px,6vw,80px); --container:1040px;
+    --color-hover:#A1A1AA;
     --radius-btn:8px; --radius-card:12px; --radius-chip:999px;
     --nav-h:64px;
   }
@@ -35,6 +36,7 @@
   a{color:inherit;text-decoration:none}
   button{font:inherit;color:inherit}
   h1,h2,h3{color:var(--color-text);margin:0;text-wrap:balance}
+  h1,h2{font-family:var(--font-display)}
   p{margin:0}
   :focus-visible{outline:2px solid var(--color-text);outline-offset:3px}
   .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
@@ -57,18 +59,16 @@
   .js main > section{opacity:0;transform:translateY(10px);transition:opacity 300ms cubic-bezier(0.16,1,0.3,1),transform 300ms cubic-bezier(0.16,1,0.3,1)}
   .js main > section.is-visible{opacity:1;transform:none}
   .section{padding-block:var(--section-y)}
-  .hero{padding-block:64px 80px}
+  .hero{padding-block:72px 88px}
   .hero-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:48px;align-items:center}
   .hero-copy{min-width:0}
-  .badge{display:inline-flex;align-items:center;gap:8px;padding:4px 12px;border-radius:999px;background:var(--color-surface);border:1px solid var(--color-border);font-size:12px;color:var(--color-body);margin-bottom:24px}
-  .status-dot{width:6px;height:6px;border-radius:50%;background:var(--color-green);flex:none}
   h1{font-size:var(--text-display);font-weight:600;line-height:1.08;letter-spacing:-.035em;max-width:17ch;margin-top:0}
   .lead{margin-top:24px;max-width:54ch;font-size:var(--text-body);line-height:1.6;color:var(--color-body)}
   .actions{display:flex;flex-wrap:wrap;align-items:center;gap:var(--space-3);margin-top:32px}
-  .helper{display:flex;flex-wrap:wrap;align-items:center;column-gap:8px;row-gap:4px;margin-top:20px;font-size:12px;color:var(--color-muted);line-height:1.5}
+  .helper{display:flex;flex-wrap:wrap;align-items:center;column-gap:8px;row-gap:4px;margin-top:20px;font-size:14px;color:var(--color-body);line-height:1.5}
   .helper a{text-decoration:underline;text-underline-offset:2px;text-decoration-color:var(--color-border-hover)}
   .helper a:hover{color:var(--color-text)}
-  .copy-handle{min-height:44px;display:inline-flex;align-items:center;padding:2px 8px;background:var(--color-surface);border:1px solid var(--color-border);border-radius:6px;font-size:12px;font-weight:500;color:var(--color-text);cursor:pointer;transition:border-color 150ms ease,color 150ms ease}
+  .copy-handle{min-height:44px;display:inline-flex;align-items:center;padding:2px 10px;background:var(--color-surface);border:1px solid var(--color-border);border-radius:6px;font-size:13px;font-weight:500;color:var(--color-text);cursor:pointer;transition:border-color 150ms ease,color 150ms ease}
   .copy-handle:hover{border-color:var(--color-hover);color:var(--color-text)}
   .diagnostic{background:var(--color-surface);border:1px solid var(--color-border);border-radius:12px;padding:24px}
   .diagnostic-title{font-family:var(--font-mono);font-size:11px;line-height:1.5;letter-spacing:.08em;text-transform:uppercase;color:var(--color-muted)}
@@ -78,9 +78,7 @@
   .metric-left{font-size:12px;color:var(--color-muted)}
   .metric-value{font-family:var(--font-mono);font-size:13px;font-weight:500;color:var(--color-text);white-space:nowrap}
   .diagnostic-foot{padding-top:16px;margin-top:16px;border-top:1px solid var(--color-border);display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:12px;color:var(--color-body)}
-  .section-eyebrow{font-family:var(--font-mono);font-size:11px;line-height:1.5;letter-spacing:.08em;text-transform:uppercase;color:var(--color-muted);margin-bottom:12px}
-  .section-eyebrow + h2{margin-top:0}
-  h2{font-size:var(--text-h2);font-weight:600;line-height:1.16;letter-spacing:-.025em;max-width:24ch;margin-top:var(--space-4)}
+  h2{font-size:var(--text-h2);font-weight:600;line-height:1.16;letter-spacing:-.025em;max-width:24ch;margin-top:0}
   .section-head{max-width:60ch}
   .grid-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--space-6);margin-top:var(--space-12)}
   .problem-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--space-8);margin-top:var(--space-12)}
@@ -95,7 +93,7 @@
   .card{display:flex;flex-direction:column;background:var(--color-surface);border:1px solid var(--color-border);border-radius:var(--radius-card);padding:var(--space-6);min-width:0;transition:border-color 150ms ease}
   .card:hover{border-color:var(--color-border-hover)}
   .card h3{font-size:var(--text-h3);font-weight:600;line-height:1.35;letter-spacing:-.015em;margin-top:var(--space-4)}
-  .card p{margin-top:var(--space-3);color:var(--color-body);font-size:15px;line-height:1.6}
+  .card p{margin-top:var(--space-3);color:var(--color-body);font-size:16px;line-height:1.6}
   .card-foot{margin-top:auto;padding-top:16px;border-top:1px solid var(--color-border);display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
   .card-foot .mono{font-size:11px;letter-spacing:.08em;color:var(--color-muted)}
   .chip{display:inline-flex;align-items:center;min-height:32px;padding:0 10px;border-radius:var(--radius-chip);border:1px solid var(--color-border);font-family:var(--font-mono);font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:var(--color-muted)}
@@ -133,7 +131,7 @@
     .grid-2,.problem-grid{grid-template-columns:minmax(0,1fr);gap:var(--space-6);margin-top:var(--space-8)}
     .step{grid-template-columns:48px minmax(0,1fr);gap:var(--space-4);padding-block:var(--space-6)}
     .step-num{font-size:18px}
-    .hero{padding-block:56px 72px}
+    .hero{padding-block:64px 72px}
     h1{max-width:none;line-height:1.12;letter-spacing:-.03em}
     .actions{flex-direction:column;align-items:stretch}
     .actions .btn{width:100%}
@@ -162,7 +160,6 @@
   <section class="hero" id="top" aria-labelledby="hero-title">
     <div class="container hero-grid">
       <div class="hero-copy">
-        <span class="badge"><i class="status-dot" aria-hidden="true"></i>Accepting 2 UK clinic builds this month</span>
         <h1 id="hero-title">High-converting landing pages for UK aesthetic clinics.</h1>
         <p class="lead">We turn mobile visitors from Google Maps and Instagram into booked consultations in 48 hours. Fast load speeds, visible clinical proof, zero agency bloat.</p>
         <div class="actions">
@@ -185,7 +182,6 @@
 
   <section class="section" aria-labelledby="problem-title">
     <div class="container">
-      <p class="section-eyebrow">01 / Why clinics lose mobile traffic</p>
       <h2 id="problem-title">Paid traffic is expensive. Slow pages waste it.</h2>
       <div class="problem-grid">
         <article class="problem-item">
@@ -209,13 +205,12 @@
 
   <section class="section" id="work" aria-labelledby="work-title">
     <div class="container">
-      <p class="section-eyebrow">02 / Selected work</p>
       <h2 id="work-title">Built for speed and mobile conversion.</h2>
       <div class="grid-2">
         <article class="card">
           <div class="specimen" role="img" aria-label="Preview of Harrogate Skin and Laser mobile landing page with rating proof and a booking button">
             <div class="preview">
-              <div class="preview-top"><span class="preview-brand">HARROGATE SKIN &amp; LASER</span><span class="preview-badge"><i class="status-dot" aria-hidden="true"></i>Doctor-Led</span></div>
+              <div class="preview-top"><span class="preview-brand">HARROGATE SKIN &amp; LASER</span><span class="preview-badge">Doctor-Led</span></div>
               <span class="rating-pill">4.9 Google Rating (142 Reviews)</span>
               <p class="preview-title">Medical-grade skin &amp; laser consultations.</p>
               <span class="preview-cta">Book Skin Assessment</span>
@@ -244,7 +239,6 @@
 
   <section class="section" aria-labelledby="process-title">
     <div class="container">
-      <p class="section-eyebrow">03 / How it works</p>
       <h2 id="process-title">From mobile audit to live page in 48 hours.</h2>
       <div class="step-list">
         <article class="step">
