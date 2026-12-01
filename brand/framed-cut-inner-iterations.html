@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wexper Builds / Inner Plane Iterations</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Manrope:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{--paper:#F3E8E1;--surface:#FFFFFF;--ink:#2B2320;--body:#4E453F;--muted:#6B625C;--line:#DCCFC6;--accent:#9A5138}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--body);font:400 16px/1.6 'Manrope',sans-serif;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:1240px;margin:auto;padding:56px 24px 96px}
+  .eyebrow{font:500 12px/1.4 'IBM Plex Mono',monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+  h1{font:600 clamp(36px,5vw,56px)/1.05 'Outfit',sans-serif;letter-spacing:-.045em;color:var(--ink);margin:12px 0 14px}
+  .intro{max-width:74ch;font-size:17px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:18px;margin-top:44px}
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:24px;min-height:380px}
+  .tag{font:500 11px/1.4 'IBM Plex Mono',monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:12px}
+  h2{font:600 21px/1.15 'Outfit',sans-serif;letter-spacing:-.035em;color:var(--ink);margin:0 0 14px}
+  .stage{min-height:110px;display:flex;align-items:center;gap:24px;flex-wrap:wrap;padding-bottom:18px;border-bottom:1px solid var(--line)}
+  dl{margin:16px 0 0;display:grid;grid-template-columns:70px 1fr;gap:6px 12px;font-size:13px}
+  dt{font:500 10px/1.5 'IBM Plex Mono',monospace;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+  dd{margin:0}
+  .favicon{background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:9px;display:flex;align-items:center;justify-content:center}
+  .note{margin-top:44px;padding:24px;background:#EDE0D8;border-radius:8px;font-size:14px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="eyebrow">Wexper Builds / Inner plane iterations</div>
+  <h1>Ten interiors. One frame.</h1>
+  <p class="intro">The outer frame is fixed in every version. Only the two inner planes change: their height, width, alignment, chamfer and reveal. The live site mark is unchanged.</p>
+
+  <div class="grid">
+
+    <div class="card"><div class="tag">01 / Baseline</div><h2>Opposing chamfers</h2>
+      <div class="stage"><svg viewBox="0 0 24 24" width="96" height="96" aria-label="Opposing chamfers"><rect x="1" y="1" width="22" height="22" rx="2" fill="none" stroke="#2B2320" stroke-width="1"/><path d="M8 5H11V19H5V8Z" fill="#2B2320"/><path d="M13 13H21V16L18 19H13Z" fill="#2B2320"/></svg><div class="favicon"><svg viewBox="0 0 24 24" width="32" height="32" aria-label="favicon"><rect width="24" height="24" rx="4" fill="#F3E8E1"/><rect x="1" y="1" width="22" height="22" rx="2" fill="none" stroke="#2B2320" stroke-width="1"/><path d="M8 5H11V19H5V8Z" fill="#2B2320"/><path d="M13 13H21V16L18 19H13Z" fill="#2B2320"/></svg></div></div>
+      <dl><dt>Inside</dt><dd>Tall plane and lower plane, opposite cuts, two-unit reveal.</dd><dt>Intent</dt><dd>Founder and build on one baseline.</dd></dl>
+    </div>
+
+    <div class="card"><div class="tag">02 / Weight</div><h2>Equal planes</h2>
+      <div class="stage"><svg viewBox="0 0 24 24" width="96" height="96" aria-label="Equal planes"><rect x="1" y="1" width="22" height="22" rx="2" fill="none" stroke="#2B2320" stroke-width="1"/><path d="M7 5H11V19H5V8Z" fill="#2B2320"/><path d="M13 13H19V16L17 19H13Z" fill="#2B2320"/></svg><div class="favicon"><svg viewBox="0 0 24 24" width="32" height="32" aria-label="favicon"><rect width="24" height="24" rx="4" fill="#F3E8E1"/><rect x="1" y="1" width="22" height="22" rx="2" fill="none" stroke="#2B2320" stroke-width="1"/><path d="M7 5H11V19H5V8Z" fill="#2B2320"/><path d="M13 13H19V16L17 19H13Z" fill="#2B2320"/></svg></div></div>
+      <dl><dt>Inside</dt><dd>Both planes six units wide.</dd><dt>Intent</dt><dd>The founder and the build carry equal weight.</dd></dl>
+    </div>
+
+    <div class="card"><div class="tag">03 / Height</div><h2>Full-height founder</h2>
+      <div class="stage"><svg viewBox="0 0 24 24" width="96" height="96" aria-label="Full-height founder"><rect x="1" y="1" width="22" height="22" rx="2" fill="none" stroke="#2B2320" stroke-width="1"/><path d="M8 3H11V21H5V6Z" fill="#2B2320"/><path d="M13 15H21V18L18 21H13Z" fill="#2B2320"/></svg><div class="favicon"><svg viewBox="0 0 24 24" width="32" height="32" aria-label="favicon"><rect width="24" height="24" rx="4" fill="#F3E8E1"/><rect x="1" y="1" width="22" height="22" rx="2" fill="none" stroke="#2B2320" stroke-width="1"/><path d="M8 3H11V21H5V6Z" fill="#2B2320"/><path d="M13 15H21V18L18 21H13Z" fill="#2B2320"/></svg></div></div>
+      <dl><dt>Inside</dt><dd>Tall plane touches the full frame height.</dd><dt>Intent</dt><dd>Direct involvement from start to finish.</dd></dl>
+    </div>
+
+    <div class="card"><div class="tag">04 / Timing</div><h2>Raised build</h2>
+      <div class="stage"><svg viewBox="0 0 24 24" width="96" height="96" aria-label="Raised build"><rect x="1" y="1" width="22" height="22" rx="2" fill="none" stroke="#2B2320" stroke-width="1"/><path d="M8 5H11V19H5V8Z" fill="#2B2320"/><path d="M13 10H21V13L18 16H13Z" fill="#2B2320"/></svg><div class="favicon"><svg viewBox="0 0 24 24" width="32" height="32" aria-label="favicon"><rect width="24" height="24" rx="4" fill="#F3E8E1"/><rect x="1" y="1" width="22" height="22" rx="2" fill="none" stroke="#2B2320" stroke-width="1"/><path d="M8 5H11V19H5V8Z" fill="#2B2320"/><path d="M13 10H21V13L18 16H13Z" fill="#2B2320"/></svg></div></div>
+      <dl><dt>Inside</dt><dd>Lower plane sits above the baseline.</dd><dt>Intent</dt><dd>The preview arrives before the final launch.</dd></dl>
+    </div>
+
+    <div class="card"><div class="tag">05 / Order</div><h2>Swapped sides</h2>
+      <div class="stage"><svg viewBox="0 0 24 24" width="96" height="96" aria-label="Swapped sides"><rect x="1" y="1" width="22" height="22" rx="2" fill="none" stroke="#2B2320" stroke-width="1"/><path d="M17 5H20V19H14V8Z" fill="#2B2320"/><path d="M5 13H13V16L10 19H5Z" fill="#2B2320"/></svg><div class="favicon"><svg viewBox="0 0 24 24" width="32" height="32" aria-label="favicon"><rect width="24" height="24" rx="4" fill="#F3E8E1"/><rect x="1" y="1" width="22" height="22" rx="2" fill="none" stroke="#2B2320" stroke-width="1"/><path d="M17 5H20V19H14V8Z" fill="#2B2320"/><path d="M5 13H13V16L10 19H5Z" fill="#2B2320"/></svg></div></div>
+      <dl><dt>Inside</dt><dd>Tall plane moves right, lower plane left.</dd><dt>Intent</dt><dd>The build leads, the founder stands behind it.</dd></dl>
+    </div>
+
+    <div class="card"><div class="tag">06 / Direction</div><h2>Parallel cuts</h2>
+      <div class="stage"><svg viewBox="0 0 24 24" width="96" height="96" aria-label="Parallel cuts"><rect x="1" y="1" width="22" height="22" rx="2" fill="none" stroke="#2B2320" stroke-width="1"/><path d="M8 5H11V19H5V8Z" fill="#2B2320"/><path d="M13 13H18L21 16V19H13Z" fill="#2B2320"/></svg><div class="favicon"><svg viewBox="0 0 24 24" width="32" height="32" aria-label="favicon"><rect width="24" height="24" rx="4" fill="#F3E8E1"/><rect x="1" y="1" width="22" height="22" rx="2" fill="none" stroke="#2B2320" stroke-width="1"/><path d="M8 5H11V19H5V8Z" fill="#2B2320"/><path d="M13 13H18L21 16V19H13Z" fill="#2B2320"/></svg></div></div>
+      <dl><dt>Inside</dt><dd>Both chamfers run in the same direction.</dd><dt>Intent</dt><dd>One shared line of movement.</dd></dl>
+    </div>
+
+    <div class="card"><div class="tag">07 / Space</div><h2>Centred pair</h2>
+      <div class="stage"><svg viewBox="0 0 24 24" width="96" height="96" aria-label="Centred pair"><rect x="1" y="1" width="22" height="22" rx="2" fill="none" stroke="#2B2320" stroke-width="1"/><path d="M9 6H11V18H6V9Z" fill="#2B2320"/><path d="M14 13H19V16L17 18H14Z" fill="#2B2320"/></svg><div class="favicon"><svg viewBox="0 0 24 24" width="32" height="32" aria-label="favicon"><rect width="24" height="24" rx="4" fill="#F3E8E1"/><rect x="1" y="1" width="22" height="22" rx="2" fill="none" stroke="#2B2320" stroke-width="1"/><path d="M9 6H11V18H6V9Z" fill="#2B2320"/><path d="M14 13H19V16L17 18H14Z" fill="#2B2320"/></svg></div></div>
+      <dl><dt>Inside</dt><dd>Smaller planes, more inner air.</dd><dt>Intent</dt><dd>Calm and restrained inside the frame.</dd></dl>
+    </div>
+
+    <div class="card"><div class="tag">08 / Alignment</div><h2>Left origin</h2>
+      <div class="stage"><svg viewBox="0 0 24 24" width="96" height="96" aria-label="Left origin"><rect x="1" y="1" width="22" height="22" rx="2" fill="none" stroke="#2B2320" stroke-width="1"/><path d="M8 5H10V19H5V8Z" fill="#2B2320"/><path d="M5 15H15V18L13 19H5Z" fill="#2B2320"/></svg><div class="favicon"><svg viewBox="0 0 24 24" width="32" height="32" aria-label="favicon"><rect width="24" height="24" rx="4" fill="#F3E8E1"/><rect x="1" y="1" width="22" height="22" rx="2" fill="none" stroke="#2B2320" stroke-width="1"/><path d="M8 5H10V19H5V8Z" fill="#2B2320"/><path d="M5 15H15V18L13 19H5Z" fill="#2B2320"/></svg></div></div>
+      <dl><dt>Inside</dt><dd>Both planes share the left edge.</dd><dt>Intent</dt><dd>One origin: the founder's direct involvement.</dd></dl>
+    </div>
+
+    <div class="card"><div class="tag">09 / Mirrored</div><h2>Opposite chamfers</h2>
+      <div class="stage"><svg viewBox="0 0 24 24" width="96" height="96" aria-label="Mirrored chamfers"><rect x="1" y="1" width="22" height="22" rx="2" fill="none" stroke="#2B2320" stroke-width="1"/><path d="M5 5H11V16L8 19H5Z" fill="#2B2320"/><path d="M13 13H18L21 16V19H13Z" fill="#2B2320"/></svg><div class="favicon"><svg viewBox="0 0 24 24" width="32" height="32" aria-label="favicon"><rect width="24" height="24" rx="4" fill="#F3E8E1"/><rect x="1" y="1" width="22" height="22" rx="2" fill="none" stroke="#2B2320" stroke-width="1"/><path d="M5 5H11V16L8 19H5Z" fill="#2B2320"/><path d="M13 13H18L21 16V19H13Z" fill="#2B2320"/></svg></div></div>
+      <dl><dt>Inside</dt><dd>Chamfers cut toward each other on a diagonal.</dd><dt>Intent</dt><dd>Strategy and delivery meeting at one edge.</dd></dl>
+    </div>
+
+    <div class="card"><div class="tag">10 / Destination</div><h2>Build as square</h2>
+      <div class="stage"><svg viewBox="0 0 24 24" width="96" height="96" aria-label="Build as square"><rect x="1" y="1" width="22" height="22" rx="2" fill="none" stroke="#2B2320" stroke-width="1"/><path d="M8 5H11V19H5V8Z" fill="#2B2320"/><rect x="13" y="13" width="8" height="6" fill="#2B2320"/></svg><div class="favicon"><svg viewBox="0 0 24 24" width="32" height="32" aria-label="favicon"><rect width="24" height="24" rx="4" fill="#F3E8E1"/><rect x="1" y="1" width="22" height="22" rx="2" fill="none" stroke="#2B2320" stroke-width="1"/><path d="M8 5H11V19H5V8Z" fill="#2B2320"/><rect x="13" y="13" width="8" height="6" fill="#2B2320"/></svg></div></div>
+      <dl><dt>Inside</dt><dd>Lower plane becomes a plain square.</dd><dt>Intent</dt><dd>The build is a fixed destination: the booked consultation.</dd></dl>
+    </div>
+
+  </div>
+
+  <div class="note">The frame did not change in any iteration. Every option uses the same 24 unit grid, the same ink and paper, and the same empty reveal. Only the inner planes were designed.</div>
+</div>
+</body>
+</html>
