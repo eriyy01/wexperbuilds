@@ -1,6 +1,6 @@
 # FRAMED_CUT_STRUCTURE.md
 
-Structure first. Color is deliberately deferred. The live site mark is unchanged.
+Structure is locked and applied to the live site. Color was decided separately in `COLOR_DECISION.md`.
 
 ## Chosen structure
 

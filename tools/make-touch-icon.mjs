@@ -3,8 +3,8 @@ import path from 'node:path';
 import zlib from 'node:zlib';
 
 const size = 180;
-const bg = [246, 241, 234, 255];
-const ink = [42, 34, 48, 255];
+const bg = [243, 232, 225, 255];
+const ink = [43, 35, 32, 255];
 const radius = 30;
 const scale = size / 24;
 
@@ -16,9 +16,10 @@ for (let y = 0; y < size; y++) {
     const i = row + 1 + x * 4;
     let px = bg;
     const gx = x / scale, gy = y / scale;
-    const inTall = gx >= 3 && gx < 9 && gy >= 2 && gy < 22 && (gy >= 6 || gx >= 8 - gy);
-    const inLow = gx >= 11 && gx < 21 && gy >= 14 && gy < 22 && (gy <= 19 || gx <= 21 - ((gy - 19) * 4) / 3);
-    if (inTall || inLow) px = ink;
+    const inFrame = gx >= 1 && gx < 23 && gy >= 1 && gy < 23 && !(gx > 2 && gx < 22 && gy > 2 && gy < 22);
+    const inTall = gx >= 5 && gx < 11 && gy >= 5 && gy < 19 && (gy >= 8 || gx >= 13 - gy);
+    const inLow = gx >= 13 && gx < 21 && gy >= 13 && gy < 19 && (gy <= 16 || gx <= 21 - (gy - 16));
+    if (inFrame || inTall || inLow) px = ink;
     const cx = x < radius ? radius : x > size - radius ? size - radius : x;
     const cy = y < radius ? radius : y > size - radius ? size - radius : y;
     const dx = x - cx, dy = y - cy;

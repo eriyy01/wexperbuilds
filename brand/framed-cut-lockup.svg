@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 232 32" role="img" aria-label="Wexper Builds">
-  <rect x="4" y="5" width="22" height="22" rx="2" fill="none" stroke="#2A2230" stroke-width="1"/>
-  <path d="M11 9H14V23H8V12Z" fill="#2A2230"/>
-  <path d="M16 17H24V20L21 23H16Z" fill="#2A2230"/>
-  <text x="38" y="21" fill="#2A2230" font-family="Outfit, Manrope, Arial, sans-serif" font-size="16" font-weight="600" letter-spacing="-0.5">Wexper Builds</text>
+  <rect x="4" y="5" width="22" height="22" rx="2" fill="none" stroke="#2B2320" stroke-width="1"/>
+  <path d="M11 9H14V23H8V12Z" fill="#2B2320"/>
+  <path d="M16 17H24V20L21 23H16Z" fill="#2B2320"/>
+  <text x="38" y="21" fill="#2B2320" font-family="Outfit, Manrope, Arial, sans-serif" font-size="16" font-weight="600" letter-spacing="-0.5">Wexper Builds</text>
 </svg>

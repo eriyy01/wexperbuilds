@@ -10,8 +10,8 @@
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Manrope:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
   :root{
-    --paper:#F6F1EA;--surface:#FFFFFF;--stone:#EADFD8;--line:#DED5D0;
-    --ink:#2A2230;--body:#57515E;--muted:#645D6B;--accent:#96523C;--accent-bright:#B46A4F;
+    --paper:#F3E8E1;--surface:#FFFFFF;--stone:#EDE0D8;--line:#DCCFC6;
+    --ink:#2B2320;--body:#4E453F;--muted:#6B625C;--accent:#9A5138;--accent-bright:#A85A3F;
     --display:'Outfit',sans-serif;--sans:'Manrope',sans-serif;--mono:'IBM Plex Mono',ui-monospace,monospace;
     --container:1140px;
   }
@@ -35,7 +35,7 @@
   .mono{font-family:var(--mono);font-size:11px;line-height:1.5;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
   .btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 24px;border-radius:4px;font-size:14px;font-weight:500;line-height:1;border:1px solid transparent;cursor:pointer;transition:background-color 160ms ease,border-color 160ms ease,transform 160ms ease}
   .btn-solid{background:var(--ink);color:#fff}
-  .btn-solid:hover{background:#3E2F47;transform:translateY(-1px)}
+  .btn-solid:hover{background:#4A3A34;transform:translateY(-1px)}
   .btn-outline{background:transparent;color:var(--ink);border-color:var(--line)}
   .btn-outline:hover{border-color:var(--accent-bright)}
   .nav{height:64px;position:sticky;top:0;z-index:20;background:rgba(244,240,232,.94);border-bottom:1px solid var(--line)}
@@ -95,24 +95,24 @@
   .audit{background:var(--surface);border:1px solid var(--line);border-radius:4px;overflow:hidden;display:grid;grid-template-columns:minmax(0,1fr)}
   .audit-copy{padding:40px 32px}
   .audit h2{margin-bottom:16px}
-  .audit-form-wrap{padding:32px;background:var(--ink);color:#F6F1EA}
-  .audit-form-wrap .field label{color:#F6F1EA}
+  .audit-form-wrap{padding:32px;background:var(--ink);color:#F3E8E1}
+  .audit-form-wrap .field label{color:#F3E8E1}
   .audit-form-wrap input,.audit-form-wrap select{color:var(--ink)}
-  .audit-form-wrap input::placeholder{color:#645D6B}
+  .audit-form-wrap input::placeholder{color:#6B625C}
   .field{display:flex;flex-direction:column;gap:8px;margin-bottom:20px}
   .field label{font-size:13px;font-weight:500;color:var(--ink)}
   .field input,.field select{min-height:48px;padding:0 14px;border:1px solid var(--line);border-radius:4px;background:var(--paper);font-size:15px}
   .field input:focus,.field select:focus{outline:2px solid var(--accent);outline-offset:1px}
-  .submit{width:100%;min-height:48px;border:0;border-radius:4px;background:#F6F1EA;color:var(--ink);font-weight:600;cursor:pointer}
-  .privacy{margin-top:12px;font-size:12px;color:#C9BFC6}
+  .submit{width:100%;min-height:48px;border:0;border-radius:4px;background:#F3E8E1;color:var(--ink);font-weight:600;cursor:pointer}
+  .privacy{margin-top:12px;font-size:12px;color:#D8CDC6}
   .mini-copy{min-height:36px;padding:0 10px;margin-left:8px;border:1px solid var(--line);border-radius:4px;background:transparent;color:inherit;font-size:12px;cursor:pointer}
-  footer{background:var(--ink);color:#DCD2D8;padding-block:56px 40px;font-size:12px}
+  footer{background:var(--ink);color:#E6DAD4;padding-block:56px 40px;font-size:12px}
   .footer-inner{display:grid;grid-template-columns:minmax(0,1fr);gap:32px}
-  .footer-brand{font:600 clamp(32px,5vw,60px)/1 var(--display);letter-spacing:-.045em;color:#F6F1EA}
+  .footer-brand{font:600 clamp(32px,5vw,60px)/1 var(--display);letter-spacing:-.045em;color:#F3E8E1}
   .footer-links{display:flex;flex-wrap:wrap;gap:20px}
-  .footer-links a:hover{color:#F6F1EA}
-  .privacy-note{margin-top:32px;padding-top:20px;border-top:1px solid #4A3B4F}
-  .privacy-note summary{cursor:pointer;color:#F6F1EA;font-weight:500}
+  .footer-links a:hover{color:#F3E8E1}
+  .privacy-note{margin-top:32px;padding-top:20px;border-top:1px solid #5A4841}
+  .privacy-note summary{cursor:pointer;color:#F3E8E1;font-weight:500}
   .privacy-note p{margin-top:12px;max-width:70ch}
   @media (min-width:768px){
     .nav-links{display:flex}
@@ -165,7 +165,7 @@
 <header class="nav">
   <div class="container nav-inner">
     <a class="brand" href="#top" aria-label="Wexper Builds home">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2H9V22H3V6Z" fill="#2A2230"/><path d="M11 14H21V19L17 22H11Z" fill="#2A2230"/></svg>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="1" y="1" width="22" height="22" rx="2" fill="none" stroke="#2B2320" stroke-width="1"/><path d="M8 5H11V19H5V8Z" fill="#2B2320"/><path d="M13 13H21V16L18 19H13Z" fill="#2B2320"/></svg>
       <span>Wexper Builds</span>
     </a>
     <nav class="nav-links" aria-label="Primary"><a href="#work">Work</a><a href="#process">Process</a><a href="#faq">FAQ</a></nav>
