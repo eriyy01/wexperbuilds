@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wexper Builds - UK Clinic Niche Kit</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --page:#FAFAFA;--surface:#FFFFFF;--subtle:#F4F4F5;--border:#E4E4E7;--border-hover:#D4D4D8;
+    --text:#111111;--body:#52525B;--meta:#71717A;--font:'Inter',system-ui,sans-serif;--mono:'JetBrains Mono',ui-monospace,monospace;
+    --h1:56px;--h2:32px;--h3:17px;--lead:16px;--label:11px;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#EEEEEE;color:var(--body);font-family:var(--font);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+  h1,h2,h3{color:var(--text);margin:0;text-wrap:balance}
+  p{margin:0}
+  .label{font-family:var(--mono);font-size:var(--label);letter-spacing:.08em;text-transform:uppercase;color:var(--meta)}
+  .sheet{width:1440px;transform:scale(.82);transform-origin:top left;background:var(--page);border:1px solid var(--border)}
+  .sheet.mobile{width:390px;transform:none}
+  .wrap{max-width:1040px;margin:auto;padding-inline:32px}
+  .sheet.mobile .wrap{padding-inline:24px}
+  .board-head{padding:36px 24px 8px;max-width:1400px;margin:auto}
+  .board-head h2{font-size:24px;letter-spacing:-.02em}
+  .board-head p{font-size:13px;margin-top:8px}
+  .module{border-top:1px solid var(--border);padding-block:88px}
+  .module-head{margin-bottom:40px}
+  .module-head h2{font-size:var(--h2);letter-spacing:-.025em;margin-top:10px;max-width:24ch}
+  .hero-alt{padding-block:88px}
+  .hero-alt h1{font-size:var(--h1);line-height:1.08;letter-spacing:-.035em;max-width:18ch}
+  .hero-alt .lead{font-size:17px;line-height:1.55;max-width:58ch;margin-top:24px}
+  .proof-line{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
+  .proof-line span{border:1px solid var(--border);border-radius:999px;padding:6px 12px;font-size:12px;color:var(--body);background:var(--surface)}
+  .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 20px;border-radius:8px;font-size:14px;font-weight:600;line-height:1;border:1px solid transparent;cursor:pointer;transition:background-color 150ms ease,border-color 150ms ease,transform 150ms ease}
+  .btn-primary{background:var(--text);color:#fff}
+  .btn-primary:hover{background:#27272A;transform:translateY(-1px)}
+  .btn-ghost{background:transparent;color:var(--text);border-color:var(--border)}
+  .btn-ghost:hover{border-color:var(--border-hover)}
+  .pathway{border-top:1px solid var(--border)}
+  .pathway-row{display:grid;grid-template-columns:56px 260px minmax(0,1fr) minmax(0,1fr);gap:24px;padding-block:26px;border-bottom:1px solid var(--border);align-items:start}
+  .pathway-row .n{font-family:var(--mono);font-size:13px;color:var(--meta);padding-top:3px}
+  .pathway-row h3{font-size:var(--h3);letter-spacing:-.015em;line-height:1.35}
+  .pathway-row .cell{font-size:14px;line-height:1.6}
+  .pathway-row .cell b{display:block;font-family:var(--mono);font-size:10px;font-weight:400;letter-spacing:.08em;text-transform:uppercase;color:var(--meta);margin-bottom:6px}
+  .review{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:56px;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:40px}
+  .quote{font-size:24px;line-height:1.4;letter-spacing:-.02em;color:var(--text);max-width:26ch}
+  .review-meta{margin-top:24px;font-size:13px;color:var(--body)}
+  .review-meta strong{color:var(--text);font-weight:600}
+  .evidence{border-left:1px solid var(--border);padding-left:32px}
+  .evidence .big{font-size:44px;line-height:1;letter-spacing:-.04em;color:var(--text);font-weight:600}
+  .evidence .label{margin-top:12px}
+  .evidence ul{list-style:none;margin:28px 0 0;padding:0}
+  .evidence li{border-top:1px solid var(--border);padding-block:12px;font-size:13px}
+  .booking{display:flex;align-items:center;justify-content:space-between;gap:24px;border:1px solid var(--border);background:var(--surface);border-radius:12px;padding:20px 24px;flex-wrap:wrap}
+  .booking h3{font-size:18px;letter-spacing:-.015em}
+  .booking p{font-size:13px;margin-top:4px}
+  .cover{width:1200px;height:630px;background:var(--text);color:#fff;position:relative;overflow:hidden;padding:72px}
+  .cover:after{content:'';position:absolute;inset:auto 0 0 0;height:1px;background:#3F3F46}
+  .cover .brandline{display:flex;align-items:center;gap:10px;font-size:14px;font-weight:600;letter-spacing:-.02em}
+  .cover h3{color:#fff;font-size:76px;line-height:1.04;letter-spacing:-.04em;max-width:15ch;margin-top:96px}
+  .cover p{color:#D4D4D8;font-size:17px;margin-top:28px}
+  .cover .rule{width:64px;height:1px;background:#71717A;margin-top:48px}
+  .cover .meta{font-family:var(--mono);font-size:11px;letter-spacing:.08em;color:#A1A1AA;text-transform:uppercase;margin-top:20px}
+  .cover svg{position:absolute;right:72px;bottom:64px}
+  .sheet.mobile h1{font-size:34px;line-height:1.12;letter-spacing:-.03em}
+  .sheet.mobile .hero-alt{padding-block:56px}
+  .sheet.mobile .module{padding-block:64px}
+  .sheet.mobile .module-head h2{font-size:28px}
+  .sheet.mobile .pathway-row{grid-template-columns:40px minmax(0,1fr);gap:12px 16px}
+  .sheet.mobile .pathway-row .cell{grid-column:2}
+  .sheet.mobile .review{grid-template-columns:1fr;gap:28px;padding:24px}
+  .sheet.mobile .quote{font-size:20px}
+  .sheet.mobile .evidence{border-left:0;border-top:1px solid var(--border);padding-left:0;padding-top:24px}
+  .sheet.mobile .actions{flex-direction:column;align-items:stretch}
+  .sheet.mobile .actions .btn{width:100%}
+  .frame-label{font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--meta);margin:28px 0 10px;padding-left:24px}
+  .cover-wrap{padding:0 24px 60px}
+</style>
+</head>
+<body>
+<div class="board-head">
+  <h2>UK clinic niche kit</h2>
+  <p>Modules designed for mobile-first aesthetic and skin clinic landing pages. No stock imagery, no rating stars, no pricing, no decorative chrome.</p>
+</div>
+
+<div class="frame-label">Desktop sheet / 1440</div>
+<div class="sheet" id="desk">
+  <section class="hero-alt wrap">
+    <p class="label">Wexper Builds / Clinic landing system</p>
+    <h1>Skin treatments explained before they are sold.</h1>
+    <p class="lead">A mobile page that shows who treats you, what the treatment involves, and how to book in three taps.</p>
+    <div class="proof-line"><span>Doctor-led consultations</span><span>Suitability checked first</span><span>No before-and-after claims</span></div>
+    <div class="actions"><a class="btn btn-primary" href="#book">Book a skin assessment</a><a class="btn btn-ghost" href="#path">See treatment pathways</a></div>
+  </section>
+
+  <section class="module wrap" id="path">
+    <div class="module-head"><p class="label">Treatment pathways</p><h2>Clear steps, no claims that cannot be supported.</h2></div>
+    <div class="pathway">
+      <article class="pathway-row"><span class="n">01</span><h3>Skin consultation</h3><div class="cell"><b>What it is</b>A consultation with a qualified practitioner who assesses your skin and discusses options.</div><div class="cell"><b>What happens next</b>You leave with a written plan. No treatment is booked until you decide.</div></article>
+      <article class="pathway-row"><span class="n">02</span><h3>Laser hair removal</h3><div class="cell"><b>What it is</b>A course of treatments spaced to match hair growth cycles, with suitability checked first.</div><div class="cell"><b>What happens next</b>Your practitioner explains the number of sessions and aftercare before any booking.</div></article>
+      <article class="pathway-row"><span class="n">03</span><h3>Medical-grade skincare</h3><div class="cell"><b>What it is</b>Products selected around your skin condition and tolerance, not a generic routine.</div><div class="cell"><b>What happens next</b>You receive a short regimen and a review point to check how your skin responds.</div></article>
+    </div>
+  </section>
+
+  <section class="module wrap">
+    <div class="module-head"><p class="label">Clinical proof</p><h2>Evidence a patient can read in ten seconds.</h2></div>
+    <div class="review">
+      <div><p class="quote">They explained the options before anything was booked. I knew exactly what to expect.</p><p class="review-meta"><strong>Verified patient</strong> · Google review</p></div>
+      <div class="evidence"><div class="big">4.9</div><p class="label">Average from 142 verified reviews</p><ul><li>Practitioner credentials visible above the fold</li><li>Real review language, no invented quotes</li><li>Consultation before every treatment plan</li></ul></div>
+    </div>
+  </section>
+
+  <section class="module wrap" id="book">
+    <div class="module-head"><p class="label">Booking</p><h2>One decision, three taps.</h2></div>
+    <div class="booking"><div><h3>Book a skin assessment</h3><p>Connected to the clinic booking system or WhatsApp desk.</p></div><a class="btn btn-primary" href="#book">Book assessment</a></div>
+  </section>
+</div>
+
+<div class="frame-label">Mobile sheet / 390</div>
+<div class="sheet mobile" id="mob">
+  <section class="hero-alt wrap">
+    <p class="label">Wexper Builds / Clinic landing system</p>
+    <h1>Skin treatments explained before they are sold.</h1>
+    <p class="lead">A mobile page that shows who treats you, what the treatment involves, and how to book in three taps.</p>
+    <div class="proof-line"><span>Doctor-led consultations</span><span>Suitability checked first</span><span>No before-and-after claims</span></div>
+    <div class="actions"><a class="btn btn-primary" href="#book">Book a skin assessment</a><a class="btn btn-ghost" href="#path">See treatment pathways</a></div>
+  </section>
+  <section class="module wrap">
+    <div class="module-head"><p class="label">Treatment pathways</p><h2>Clear steps, no claims that cannot be supported.</h2></div>
+    <div class="pathway">
+      <article class="pathway-row"><span class="n">01</span><h3>Skin consultation</h3><div class="cell"><b>What it is</b>A consultation with a qualified practitioner who assesses your skin and discusses options.</div><div class="cell"><b>What happens next</b>You leave with a written plan. No treatment is booked until you decide.</div></article>
+      <article class="pathway-row"><span class="n">02</span><h3>Laser hair removal</h3><div class="cell"><b>What it is</b>A course of treatments spaced to match hair growth cycles, with suitability checked first.</div><div class="cell"><b>What happens next</b>Your practitioner explains the number of sessions and aftercare before any booking.</div></article>
+      <article class="pathway-row"><span class="n">03</span><h3>Medical-grade skincare</h3><div class="cell"><b>What it is</b>Products selected around your skin condition and tolerance, not a generic routine.</div><div class="cell"><b>What happens next</b>You receive a short regimen and a review point to check how your skin responds.</div></article>
+    </div>
+  </section>
+  <section class="module wrap">
+    <div class="module-head"><p class="label">Clinical proof</p><h2>Evidence a patient can read in ten seconds.</h2></div>
+    <div class="review">
+      <div><p class="quote">They explained the options before anything was booked. I knew exactly what to expect.</p><p class="review-meta"><strong>Verified patient</strong> · Google review</p></div>
+      <div class="evidence"><div class="big">4.9</div><p class="label">Average from 142 verified reviews</p><ul><li>Practitioner credentials visible above the fold</li><li>Real review language, no invented quotes</li><li>Consultation before every treatment plan</li></ul></div>
+    </div>
+  </section>
+  <section class="module wrap">
+    <div class="module-head"><p class="label">Booking</p><h2>One decision, three taps.</h2></div>
+    <div class="booking"><div><h3>Book a skin assessment</h3><p>Connected to the clinic booking system or WhatsApp desk.</p></div><a class="btn btn-primary" href="#book">Book assessment</a></div>
+  </section>
+</div>
+
+<div class="frame-label">Instagram teardown cover / 1200 x 630</div>
+<div class="cover-wrap"><div class="cover">
+  <div class="brandline"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><rect x="3" y="2" width="8" height="20" fill="#FAFAFA"/><rect x="3" y="14" width="18" height="8" fill="#FAFAFA"/></svg>Wexper Builds</div>
+  <h3>Sixty seconds on your mobile page.</h3>
+  <p>Send your clinic URL on Instagram. Get a direct teardown of what costs you consultations.</p>
+  <div class="rule"></div>
+  <p class="meta">Free teardown / UK aesthetic and skin clinics</p>
+</div></div>
+</body>
+</html>

@@ -62,4 +62,11 @@ const headers = `/*
 `;
 fs.writeFileSync(path.join(outDir, '_headers'), headers, 'utf8');
 
+const distDir = path.join(root, 'dist');
+fs.rmSync(distDir, { recursive: true, force: true });
+fs.mkdirSync(distDir, { recursive: true });
+for (const file of fs.readdirSync(outDir)) {
+  fs.copyFileSync(path.join(outDir, file), path.join(distDir, file));
+}
 console.log(`wrote ${path.join(outDir, 'index.html')} (${html.length} bytes)`);
+console.log(`wrote ${path.join(distDir, 'index.html')} for Cloudflare Pages`);
