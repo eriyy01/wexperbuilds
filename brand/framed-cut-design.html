@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wexper Builds / Framed Cut Structure</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Manrope:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#F6F1EA;--surface:#FFFFFF;--ink:#2A2230;--body:#57515E;--muted:#645D6B;--line:#DED5D0}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--body);font:400 16px/1.6 'Manrope',sans-serif;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:1120px;margin:auto;padding:56px 24px 96px}
+  .eyebrow{font:500 12px/1.4 'IBM Plex Mono',monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+  h1{font:600 clamp(36px,5vw,54px)/1.05 'Outfit',sans-serif;letter-spacing:-.045em;color:var(--ink);margin:12px 0 14px}
+  .intro{max-width:70ch;font-size:17px}
+  h2{font:600 22px/1.2 'Outfit',sans-serif;letter-spacing:-.03em;color:var(--ink);margin:56px 0 20px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:18px}
+  .panel{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:28px}
+  .panel h3{font:600 18px/1.2 'Outfit',sans-serif;letter-spacing:-.02em;color:var(--ink);margin:0 0 20px}
+  .panel p{font-size:14px;margin-top:14px}
+  .sizes{display:flex;align-items:flex-end;gap:26px;flex-wrap:wrap;min-height:110px}
+  .dark{background:var(--ink);color:#DCD2D8;border-color:var(--ink)}
+  .dark h3{color:#F6F1EA}
+  .lockup{display:flex;align-items:center;gap:14px}
+  .lockup span{font:600 17px/1 'Outfit',sans-serif;letter-spacing:-.04em;color:var(--ink)}
+  .stacked{display:flex;flex-direction:column;align-items:flex-start;gap:12px}
+  .stacked span{font:600 18px/1 'Outfit',sans-serif;letter-spacing:-.04em;color:var(--ink)}
+  .code{font:400 12px/1.6 'IBM Plex Mono',monospace;background:var(--bg);border-radius:4px;padding:12px;display:block;white-space:pre-wrap;color:var(--ink)}
+  .rule{height:1px;background:var(--line);margin:20px 0}
+  .bad{display:flex;gap:18px;flex-wrap:wrap}
+  .bad div{width:96px;height:96px;border:1px solid var(--line);border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:11px;color:var(--muted)}
+  .note{margin-top:48px;padding:24px;background:#EADFD8;border-radius:8px;font-size:14px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="eyebrow">Wexper Builds / Framed Cut / Structure</div>
+  <h1>Locked structure. Color comes later.</h1>
+  <p class="intro">This page fixes the form only: grid, frame, planes, clear space, sizes, lockups and usage. Everything is drawn in one ink and one paper so no color decision is implied. The live site mark remains unchanged.</p>
+
+  <h2>Anatomy</h2>
+  <div class="grid">
+    <div class="panel">
+      <h3>Exact geometry, 24 unit grid</h3>
+      <svg viewBox="0 0 24 24" width="240" height="240" role="img" aria-label="Framed Cut grid anatomy">
+        <g stroke="#DED5D0" stroke-width="0.25"><path d="M1 0V24M3 0V24M5 0V24M8 0V24M11 0V24M13 0V24M16 0V24M18 0V24M21 0V24M23 0V24"/><path d="M0 1H24M0 3H24M0 5H24M0 8H24M0 11H24M0 13H24M0 16H24M0 19H24M0 21H24M0 23H24"/></g>
+        <rect x="1" y="1" width="22" height="22" rx="2" fill="none" stroke="#2A2230" stroke-width="1"/>
+        <path d="M8 5H11V19H5V8Z" fill="#2A2230"/>
+        <path d="M13 13H21V16L18 19H13Z" fill="#2A2230"/>
+      </svg>
+      <p>Frame stroke 1 unit at x1 y1, 22 by 22, corner radius 2. Inner padding is 2 units. Tall plane is 6 wide by 14 high with a 3 unit clipped top corner. Lower plane is 8 wide by 6 high with a 3 unit clipped bottom corner. Both planes end at y19. Reveal between planes is 2 units.</p>
+    </div>
+    <div class="panel">
+      <h3>Source paths</h3>
+      <code class="code">&lt;rect x="1" y="1" width="22" height="22" rx="2" fill="none" stroke="INK" stroke-width="1"/&gt;
+&lt;path d="M8 5H11V19H5V8Z" fill="INK"/&gt;
+&lt;path d="M13 13H21V16L18 19H13Z" fill="INK"/&gt;</code>
+      <p>One frame, two planes, two chamfers. No third element inside the mark at any size.</p>
+    </div>
+  </div>
+
+  <h2>Sizes</h2>
+  <div class="panel">
+    <div class="sizes">
+      <svg viewBox="0 0 24 24" width="16" height="16" aria-label="16px"><rect x="1" y="1" width="22" height="22" rx="2" fill="none" stroke="#2A2230" stroke-width="1"/><path d="M8 5H11V19H5V8Z" fill="#2A2230"/><path d="M13 13H21V16L18 19H13Z" fill="#2A2230"/></svg>
+      <svg viewBox="0 0 24 24" width="24" height="24" aria-label="24px"><rect x="1" y="1" width="22" height="22" rx="2" fill="none" stroke="#2A2230" stroke-width="1"/><path d="M8 5H11V19H5V8Z" fill="#2A2230"/><path d="M13 13H21V16L18 19H13Z" fill="#2A2230"/></svg>
+      <svg viewBox="0 0 24 24" width="32" height="32" aria-label="32px"><rect x="1" y="1" width="22" height="22" rx="2" fill="none" stroke="#2A2230" stroke-width="1"/><path d="M8 5H11V19H5V8Z" fill="#2A2230"/><path d="M13 13H21V16L18 19H13Z" fill="#2A2230"/></svg>
+      <svg viewBox="0 0 24 24" width="48" height="48" aria-label="48px"><rect x="1" y="1" width="22" height="22" rx="2" fill="none" stroke="#2A2230" stroke-width="1"/><path d="M8 5H11V19H5V8Z" fill="#2A2230"/><path d="M13 13H21V16L18 19H13Z" fill="#2A2230"/></svg>
+      <svg viewBox="0 0 24 24" width="96" height="96" aria-label="96px"><rect x="1" y="1" width="22" height="22" rx="2" fill="none" stroke="#2A2230" stroke-width="1"/><path d="M8 5H11V19H5V8Z" fill="#2A2230"/><path d="M13 13H21V16L18 19H13Z" fill="#2A2230"/></svg>
+      <svg viewBox="0 0 24 24" width="180" height="180" aria-label="180px"><rect x="1" y="1" width="22" height="22" rx="2" fill="none" stroke="#2A2230" stroke-width="1"/><path d="M8 5H11V19H5V8Z" fill="#2A2230"/><path d="M13 13H21V16L18 19H13Z" fill="#2A2230"/></svg>
+    </div>
+    <p>Minimum 16px. Below 16px the frame stroke and the reveal can merge. Use the favicon version below 16px.</p>
+  </div>
+
+  <h2>Lockups</h2>
+  <div class="grid">
+    <div class="panel">
+      <h3>Horizontal</h3>
+      <div class="lockup">
+        <svg viewBox="0 0 24 24" width="32" height="32" aria-hidden="true"><rect x="1" y="1" width="22" height="22" rx="2" fill="none" stroke="#2A2230" stroke-width="1"/><path d="M8 5H11V19H5V8Z" fill="#2A2230"/><path d="M13 13H21V16L18 19H13Z" fill="#2A2230"/></svg>
+        <span>Wexper Builds</span>
+      </div>
+      <p>Mark 24px, gap 12px, wordmark Outfit SemiBold 16px with -0.04em tracking.</p>
+    </div>
+    <div class="panel">
+      <h3>Stacked</h3>
+      <div class="stacked">
+        <svg viewBox="0 0 24 24" width="48" height="48" aria-hidden="true"><rect x="1" y="1" width="22" height="22" rx="2" fill="none" stroke="#2A2230" stroke-width="1"/><path d="M8 5H11V19H5V8Z" fill="#2A2230"/><path d="M13 13H21V16L18 19H13Z" fill="#2A2230"/></svg>
+        <span>Wexper Builds</span>
+      </div>
+      <p>For avatars, documents and centered layouts. Keep the wordmark centered under the mark.</p>
+    </div>
+    <div class="panel dark">
+      <h3>Reversed structure</h3>
+      <div class="lockup">
+        <svg viewBox="0 0 24 24" width="32" height="32" aria-hidden="true"><rect x="1" y="1" width="22" height="22" rx="2" fill="none" stroke="#F6F1EA" stroke-width="1"/><path d="M8 5H11V19H5V8Z" fill="#F6F1EA"/><path d="M13 13H21V16L18 19H13Z" fill="#F6F1EA"/></svg>
+        <span style="color:#F6F1EA">Wexper Builds</span>
+      </div>
+      <p>Same geometry, inverted value. This is a structural option only; final colors come later.</p>
+    </div>
+  </div>
+
+  <h2>Favicon and touch icon</h2>
+  <div class="grid">
+    <div class="panel">
+      <h3>Favicon</h3>
+      <svg viewBox="0 0 24 24" width="96" height="96" aria-hidden="true"><rect width="24" height="24" rx="4" fill="#F6F1EA"/><rect x="1" y="1" width="22" height="22" rx="2" fill="none" stroke="#2A2230" stroke-width="1"/><path d="M8 5H11V19H5V8Z" fill="#2A2230"/><path d="M13 13H21V16L18 19H13Z" fill="#2A2230"/></svg>
+      <p>Outer tile radius 4, inner frame radius 2. Two radii, no third shape.</p>
+      <div class="rule"></div>
+      <h3>Clear space</h3>
+      <p>Keep one frame width on every side. The frame itself provides the first ring, so add one more frame width externally.</p>
+    </div>
+    <div class="panel">
+      <h3>Misuse, avoid</h3>
+      <div class="bad">
+        <div>no rotation</div>
+        <div>no outline</div>
+        <div>no text inside</div>
+        <div>no stretch</div>
+        <div>no fill reveal</div>
+        <div>no third plane</div>
+      </div>
+      <p>The reveal stays empty. The two chamfers stay opposite. The frame stays square.</p>
+    </div>
+  </div>
+
+  <div class="note">Structure decision: V1 Classic, refined with true opposing chamfers and a locked 24 unit grid. Color is deliberately deferred. The frame means the studio's standard, the tall plane means the founder, the lower plane means the build, and the two-unit reveal means the clinic's own space.</div>
+</div>
+</body>
+</html>
