@@ -10,139 +10,117 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
-:root {
-    --color-page:#FAFAFA; --color-surface:#FFFFFF; --color-subtle:#F4F4F5;
-    --color-border:#E4E4E7; --color-border-hover:#D4D4D8;
-    --color-text:#111111; --color-body:#52525B; --color-muted:#71717A;
-    --color-action:#111111; --color-action-hover:#27272A;
-    --font-sans:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;
-    --font-mono:'JetBrains Mono',ui-monospace,SFMono-Regular,monospace;
-    --font-display:'Playfair Display',Georgia,serif;
-    --text-display:clamp(34px,5vw,56px); --text-h2:clamp(28px,2.6vw,32px);
-    --text-h3:17px; --text-body:17px; --text-label:11px; --text-small:12px;
-    --space-1:4px; --space-2:8px; --space-3:12px; --space-4:16px; --space-6:24px;
-    --space-8:32px; --space-10:40px; --space-12:48px; --space-16:64px;
-    --section-y:clamp(56px,6vw,80px); --container:1040px;
-    --color-hover:#A1A1AA;
-    --radius-btn:8px; --radius-card:12px; --radius-chip:999px;
-    --nav-h:64px;
-  }
+
+  :root{--bg:#FAFAFA;--surface:#FFFFFF;--line:#E4E4E7;--ink:#111111;--muted:#52525B;--soft:#71717A;--sans:'Geist',system-ui,sans-serif;--mono:'Geist Mono',ui-monospace,monospace;--container:1120px}
   *{box-sizing:border-box}
   html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-  [id]{scroll-margin-top:calc(var(--nav-h) + 16px)}
-  body{margin:0;background:var(--color-page);color:var(--color-body);font-family:var(--font-sans);font-size:var(--text-body);line-height:1.6;-webkit-font-smoothing:antialiased;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+  [id]{scroll-margin-top:80px}
+  body{margin:0;background:var(--bg);color:var(--muted);font:400 16px/1.6 var(--sans);-webkit-font-smoothing:antialiased;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
   a{color:inherit;text-decoration:none}
-  button{font:inherit;color:inherit}
-  h1,h2,h3{color:var(--color-text);margin:0;text-wrap:balance}
-  h1,h2{font-family:var(--font-display)}
+  button,input,select{font:inherit;color:inherit}
+  h1,h2,h3{color:var(--ink);margin:0;text-wrap:balance;font-family:var(--sans);font-weight:500;letter-spacing:-.03em;line-height:1.06}
+  h1{font-size:clamp(40px,6vw,76px)}
+  h2{font-size:clamp(28px,3.4vw,44px)}
+  h3{font-size:18px;letter-spacing:-.02em;line-height:1.35}
   p{margin:0}
-  :focus-visible{outline:2px solid var(--color-text);outline-offset:3px}
+  img{display:block;max-width:100%;height:auto}
+  :focus-visible{outline:2px solid var(--ink);outline-offset:3px}
   .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
-  .skip-link{position:absolute;left:-9999px;top:8px;z-index:50;background:#111;color:#fff;padding:10px 16px;border-radius:var(--radius-btn)}
+  .skip-link{position:absolute;left:-9999px;top:8px;z-index:50;background:var(--ink);color:#fff;padding:10px 16px;border-radius:6px}
   .skip-link:focus{left:8px}
   .container{width:100%;max-width:var(--container);margin-inline:auto;padding-inline:clamp(24px,3vw,32px)}
-  .mono{font-family:var(--font-mono);font-size:var(--text-label);line-height:1.5;letter-spacing:.08em;text-transform:uppercase;color:var(--color-muted)}
-  .btn{display:inline-flex;align-items:center;justify-content:center;gap:var(--space-2);min-height:44px;padding:0 20px;border-radius:var(--radius-btn);font-size:14px;font-weight:600;line-height:1;letter-spacing:-.01em;transition:background-color 150ms ease,border-color 150ms ease,color 150ms ease,transform 150ms ease;border:1px solid transparent;cursor:pointer;white-space:nowrap}
-  .btn-primary{background:var(--color-action);color:#fff}
-  .btn-primary:hover{background:var(--color-action-hover);transform:translateY(-1px)}
-  .btn-ghost{background:transparent;color:var(--color-text);border-color:var(--color-border)}
-  .btn-ghost:hover{border-color:var(--color-border-hover);background:var(--color-surface)}
-  .nav{height:var(--nav-h);position:sticky;top:0;z-index:20;background:rgba(250,250,250,.85);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--color-border);padding-inline:env(safe-area-inset-left) env(safe-area-inset-right)}
-  .nav-inner{height:100%;display:flex;align-items:center;justify-content:space-between;gap:var(--space-4)}
+  .mono{font-family:var(--mono);font-size:11px;line-height:1.5;letter-spacing:.06em;text-transform:uppercase;color:var(--soft)}
+  .btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 22px;border-radius:6px;font-size:14px;font-weight:500;line-height:1;border:1px solid transparent;cursor:pointer;transition:background-color 150ms ease,border-color 150ms ease,transform 150ms ease}
+  .btn-solid{background:var(--ink);color:#fff}
+  .btn-solid:hover{background:#292929;transform:translateY(-1px)}
+  .btn-outline{background:var(--surface);color:var(--ink);border-color:var(--line)}
+  .btn-outline:hover{border-color:#A1A1AA}
+  .nav{height:64px;position:sticky;top:0;z-index:20;background:rgba(250,250,250,.9);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+  .nav-inner{height:100%;display:flex;align-items:center;justify-content:space-between;gap:24px}
   .brand{display:inline-flex;align-items:center;gap:10px;flex:none}
   .brand svg{width:22px;height:22px;display:block}
-  .brand span{font-size:15px;font-weight:600;letter-spacing:-.02em;color:var(--color-text);white-space:nowrap}
-  main section{border-top:1px solid var(--color-border)}
+  .brand span{font-size:15px;font-weight:600;letter-spacing:-.02em;color:var(--ink);white-space:nowrap}
+  .nav-links{display:none;align-items:center;gap:26px;font-size:13px;color:var(--muted)}
+  .nav-links a:hover{color:var(--ink)}
+  .nav-cta{min-height:38px;padding:0 18px;font-size:13px}
+  main section{border-top:1px solid var(--line)}
   main section:first-child{border-top:0}
-  .js main > section{opacity:0;transform:translateY(10px);transition:opacity 300ms cubic-bezier(0.16,1,0.3,1),transform 300ms cubic-bezier(0.16,1,0.3,1)}
-  .js main > section.is-visible{opacity:1;transform:none}
-  .section{padding-block:var(--section-y)}
-  .hero{padding-block:72px 88px}
-  .hero-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:48px;align-items:center}
-  .hero-copy{min-width:0}
-  h1{font-size:var(--text-display);font-weight:600;line-height:1.08;letter-spacing:-.035em;max-width:17ch;margin-top:0}
-  .lead{margin-top:24px;max-width:54ch;font-size:var(--text-body);line-height:1.6;color:var(--color-body)}
-  .actions{display:flex;flex-wrap:wrap;align-items:center;gap:var(--space-3);margin-top:32px}
-  .helper{display:flex;flex-wrap:wrap;align-items:center;column-gap:8px;row-gap:4px;margin-top:20px;font-size:14px;color:var(--color-body);line-height:1.5}
-  .helper a{text-decoration:underline;text-underline-offset:2px;text-decoration-color:var(--color-border-hover)}
-  .helper a:hover{color:var(--color-text)}
-  .copy-handle{min-height:44px;display:inline-flex;align-items:center;padding:2px 10px;background:var(--color-surface);border:1px solid var(--color-border);border-radius:6px;font-size:13px;font-weight:500;color:var(--color-text);cursor:pointer;transition:border-color 150ms ease,color 150ms ease}
-  .copy-handle:hover{border-color:var(--color-hover);color:var(--color-text)}
-  .diagnostic{background:var(--color-surface);border:1px solid var(--color-border);border-radius:12px;padding:24px}
-  .diagnostic-title{font-family:var(--font-mono);font-size:11px;line-height:1.5;letter-spacing:.08em;text-transform:uppercase;color:var(--color-muted)}
-  .metric-list{margin-top:20px;border-top:1px solid var(--color-border)}
-  .metric{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:14px;border-bottom:1px solid var(--color-border)}
-  .metric-label{font-size:14px;font-weight:500;color:var(--color-text)}
-  .metric-left{font-size:12px;color:var(--color-muted)}
-  .metric-value{font-family:var(--font-mono);font-size:13px;font-weight:500;color:var(--color-text);white-space:nowrap}
-  .diagnostic-foot{padding-top:16px;margin-top:16px;border-top:1px solid var(--color-border);display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:12px;color:var(--color-body)}
-  h2{font-size:var(--text-h2);font-weight:600;line-height:1.16;letter-spacing:-.025em;max-width:24ch;margin-top:0}
-  .section-head{max-width:60ch}
-  .grid-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--space-6);margin-top:var(--space-12)}
-  .problem-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--space-8);margin-top:var(--space-12)}
-  .problem-item{border-top:1px solid var(--color-border);padding-top:var(--space-6);transition:border-color 150ms ease}
-  .problem-item h3{margin-top:var(--space-4)}
-  .problem-item p{margin-top:var(--space-3);font-size:15px;line-height:1.6}
-  .problem-item > p.mono,.card > p.mono,.card-foot > .mono{font-size:var(--text-label);line-height:1.5;letter-spacing:.08em;color:var(--color-muted)}
-  .step-list{margin-top:var(--space-12);border-top:1px solid var(--color-border)}
-  .step{display:grid;grid-template-columns:80px minmax(0,1fr);gap:var(--space-6);padding-block:24px;border-bottom:1px solid var(--color-border)}
-  .step-num{font-family:var(--font-mono);font-size:24px;font-weight:500;color:var(--color-text);letter-spacing:-.04em;line-height:1}
-  .problem-item > p.mono{color:var(--color-text);font-weight:500}
-  .card{display:flex;flex-direction:column;background:var(--color-surface);border:1px solid var(--color-border);border-radius:var(--radius-card);padding:var(--space-6);min-width:0;transition:border-color 150ms ease}
-  .card:hover{border-color:var(--color-border-hover)}
-  .card h3{font-size:var(--text-h3);font-weight:600;line-height:1.35;letter-spacing:-.015em;margin-top:var(--space-4)}
-  .card p{margin-top:var(--space-3);color:var(--color-body);font-size:16px;line-height:1.6}
-  .card-foot{margin-top:auto;padding-top:16px;border-top:1px solid var(--color-border);display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
-  .card-foot .mono{font-size:11px;letter-spacing:.08em;color:var(--color-muted)}
-  .chip{display:inline-flex;align-items:center;min-height:32px;padding:0 10px;border-radius:var(--radius-chip);border:1px solid var(--color-border);font-family:var(--font-mono);font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:var(--color-muted)}
-  .specimen{height:240px;background:var(--color-subtle);border:1px solid var(--color-border);border-radius:8px;overflow:hidden;position:relative;padding:20px 20px 0;display:flex;align-items:flex-end;justify-content:center}
-  .preview{width:88%;background:var(--color-surface);border:1px solid var(--color-border);border-bottom:0;border-radius:12px 12px 0 0;padding:20px}
-  .preview-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}
-  .preview-brand{font-family:var(--font-mono);font-size:10px;font-weight:500;color:var(--color-text);letter-spacing:.06em;line-height:1.4}
-  .preview-badge{display:inline-flex;align-items:center;gap:6px;font-size:10px;color:var(--color-body);white-space:nowrap}
-  .rating-pill{background:var(--color-page);border:1px solid var(--color-border);font-size:11px;padding:4px 10px;border-radius:999px;display:inline-block;margin-bottom:12px;color:var(--color-body)}
-  .preview-title{font-size:16px;font-weight:600;line-height:1.35;color:var(--color-text);margin-bottom:12px}
-  .preview-cta{display:block;width:100%;background:var(--color-text);color:#fff;font-size:12px;font-weight:500;padding:10px 16px;border-radius:6px;text-align:center}
-  .shade-row{display:flex;align-items:center;gap:8px;margin-bottom:16px}
-  .shade{width:14px;height:14px;border-radius:50%;display:block;border:1px solid var(--color-border);flex:none}
-  .shade.active{box-shadow:0 0 0 2px var(--color-text)}
-  .shade-label{font-size:11px;color:var(--color-body);margin-left:4px}
-  .final{display:flex;flex-direction:column;gap:32px;background:var(--color-surface);border:1px solid var(--color-border);border-radius:16px;padding:32px}
-  .final-copy{min-width:0}
-  .final h2{max-width:20ch;margin-top:0}
-  .final .lead{margin-top:16px}
-  .final-actions{display:flex;flex-direction:column;align-items:flex-start;gap:12px;flex:none}
-  .final-actions .helper{margin-top:0}
-  .final .btn{white-space:normal;max-width:100%}
-  footer{border-top:1px solid var(--color-border);padding-block:var(--space-8);padding-inline:env(safe-area-inset-left) env(safe-area-inset-right)}
-  .footer-inner{display:flex;flex-direction:column;align-items:center;justify-content:space-between;gap:var(--space-4);font-size:var(--text-small);color:var(--color-muted)}
-  @media (min-width:640px){.footer-inner{flex-direction:row}}
+  .js main>section{opacity:0;transform:translateY(10px);transition:opacity 300ms cubic-bezier(.16,1,.3,1),transform 300ms cubic-bezier(.16,1,.3,1)}
+  .js main>section.is-visible{opacity:1;transform:none}
+  .section{padding-block:72px}
+  .hero{padding-block:80px 96px}
+  .hero-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:56px;align-items:end}
+  .hero h1{margin-bottom:28px}
+  .lead{font-size:18px;line-height:1.6;max-width:52ch}
+  .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
+  .hero-photo{width:100%;height:420px;object-fit:cover;border-radius:4px;background:#EEE}
+  .strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding-block:22px}
+  .strip-inner{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px}
+  .strip-links{display:flex;flex-wrap:wrap;gap:24px;font-size:13px;color:var(--muted)}
+  .section-head{margin-bottom:40px}
+  .section-head h2{max-width:20ch}
+  .compare{display:grid;grid-template-columns:minmax(0,1fr);gap:40px}
+  .compare-col{border-top:2px solid var(--ink);padding-top:20px}
+  .compare-col p{margin-bottom:16px}
+  .compare-col ul{list-style:none;margin:0;padding:0}
+  .compare-col li{padding:12px 0;border-bottom:1px solid var(--line);font-size:15px}
+  .work-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:48px}
+  .work-card img{width:100%;height:360px;object-fit:cover;border-radius:4px;background:#EEE}
+  .work-card h3{margin-top:20px}
+  .work-card p{margin-top:10px;max-width:52ch}
+  .steps{border-top:1px solid var(--line)}
+  .step{display:grid;grid-template-columns:56px minmax(0,1fr);gap:24px;padding-block:26px;border-bottom:1px solid var(--line)}
+  .step-num{font-family:var(--mono);font-size:14px;color:var(--ink)}
+  .step p{margin-top:8px;max-width:68ch}
+  .faq-item{border-bottom:1px solid var(--line)}
+  .faq-item summary{list-style:none;cursor:pointer;min-height:60px;display:flex;align-items:center;justify-content:space-between;gap:16px;font-weight:500;color:var(--ink)}
+  .faq-item summary::-webkit-details-marker{display:none}
+  .faq-item summary:after{content:'+';font-family:var(--mono);font-size:16px}
+  .faq-item[open] summary:after{content:'-'}
+  .faq-item p{padding-bottom:24px;max-width:72ch}
+  .audit{display:grid;grid-template-columns:minmax(0,1fr);gap:48px}
+  .audit h2{margin-bottom:16px}
+  .field{display:flex;flex-direction:column;gap:8px;margin-bottom:20px}
+  .field label{font-size:13px;font-weight:500;color:var(--ink)}
+  .field input,.field select{min-height:48px;padding:0 14px;border:1px solid var(--line);border-radius:6px;background:var(--surface);font-size:15px}
+  .field input:focus,.field select:focus{outline:2px solid var(--ink);outline-offset:1px}
+  .submit{width:100%;min-height:48px;border:0;border-radius:6px;background:var(--ink);color:#fff;font-weight:500;cursor:pointer}
+  .privacy{margin-top:12px;font-size:12px;color:var(--soft)}
+  .mini-copy{min-height:36px;padding:0 10px;margin-left:8px;border:1px solid var(--line);border-radius:4px;background:var(--surface);font-size:12px;color:var(--ink);cursor:pointer}
+  footer{border-top:1px solid var(--line);padding-block:40px;font-size:12px;color:var(--muted)}
+  .footer-inner{display:grid;grid-template-columns:minmax(0,1fr);gap:24px}
+  .footer-links{display:flex;flex-wrap:wrap;gap:20px}
+  .footer-links a:hover{color:var(--ink)}
+  .privacy-note{margin-top:24px;padding-top:20px;border-top:1px solid var(--line)}
+  .privacy-note summary{cursor:pointer;color:var(--ink);font-weight:500}
+  .privacy-note p{margin-top:12px;max-width:70ch}
+  @media (min-width:768px){
+    .nav-links{display:flex}
+    .compare{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .work-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .audit{grid-template-columns:repeat(12,minmax(0,1fr))}
+    .audit-copy{grid-column:1 / 6}.audit-form{grid-column:7 / 13}
+    .footer-inner{grid-template-columns:repeat(3,minmax(0,1fr))}
+  }
   @media (min-width:1024px){
-    .hero-grid{grid-template-columns:repeat(12,minmax(0,1fr));gap:48px}
-    .hero-copy{grid-column:1 / 8}
-    .diagnostic{grid-column:8 / 13}
-    .final{flex-direction:row;align-items:center;justify-content:space-between}
-    .final-copy{max-width:32rem}
-    .final-actions{align-items:flex-end}
+    .hero-grid{grid-template-columns:repeat(12,minmax(0,1fr))}
+    .hero-copy{grid-column:1 / 7}.hero-media{grid-column:7 / 13}
+    .section{padding-block:96px}
+    .hero-photo{height:520px}
+    .work-card img{height:440px}
   }
-  @media (max-width:767px){
-    .grid-2,.problem-grid{grid-template-columns:minmax(0,1fr);gap:var(--space-6);margin-top:var(--space-8)}
-    .step{grid-template-columns:48px minmax(0,1fr);gap:var(--space-4);padding-block:var(--space-6)}
-    .step-num{font-size:18px}
-    .hero{padding-block:64px 72px}
-    h1{max-width:none;line-height:1.12;letter-spacing:-.03em}
-    .actions{flex-direction:column;align-items:stretch}
-    .actions .btn{width:100%}
-    .card{padding:20px}
-    .specimen{height:240px}
-  }
-  @media (prefers-reduced-motion:reduce){
-    html{scroll-behavior:auto}
-    *,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important}
-    .js main > section{opacity:1;transform:none}
-  }
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important}.js main>section{opacity:1;transform:none}}
+  /* design canvas chrome */
+  .board-bar{background:var(--ink);color:#fff;padding:10px 16px;font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase}
+  .board-intro{padding:32px 24px;max-width:1120px;margin:auto}
+  .board-intro h2{font-size:24px}.board-intro p{font-size:13px;margin-top:8px}
+  .frame-wrap{margin:24px auto;padding:0 24px;max-width:1400px}
+  .frame-label{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--soft);margin-bottom:12px}
+  .frame{width:1440px;transform:scale(.84);transform-origin:top left;background:var(--bg);border:1px solid var(--line)}
+  .frame.mobile{width:390px;transform:none;border:1px solid var(--line)}
+
 </style>
 </head>
 <body>
@@ -153,162 +131,127 @@
       <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="2" width="8" height="20" fill="#111111"/><rect x="3" y="14" width="18" height="8" fill="#111111"/></svg>
       <span>Wexper Builds</span>
     </a>
-    <a class="btn btn-primary" href="https://ig.me/m/wexper_builds" target="_blank" rel="noopener noreferrer">Request Free Audit</a>
+    <nav class="nav-links" aria-label="Primary"><a href="#work">Work</a><a href="#process">Process</a><a href="#faq">FAQ</a></nav>
+    <a class="btn btn-solid nav-cta" href="#audit">Request Audit</a>
   </div>
 </header>
 <main id="main">
   <section class="hero" id="top" aria-labelledby="hero-title">
     <div class="container hero-grid">
       <div class="hero-copy">
-        <h1 id="hero-title">High-converting landing pages for UK aesthetic clinics.</h1>
-        <p class="lead">We turn mobile visitors from Google Maps and Instagram into booked consultations in 48 hours. Fast load speeds, visible clinical proof, zero agency bloat.</p>
+        <h1 id="hero-title">Websites for UK aesthetic clinics.</h1>
+        <p class="lead">We build fast treatment pages that turn mobile visits into booked consultations. You see a working preview before you pay.</p>
         <div class="actions">
-          <a class="btn btn-primary" href="https://ig.me/m/wexper_builds" target="_blank" rel="noopener noreferrer">DM "AUDIT" for a Free 60s Teardown</a>
-          <a class="btn btn-ghost" href="#work">View Selected Work</a>
+          <a class="btn btn-solid" href="#audit">Request a free audit</a>
+          <a class="btn btn-outline" href="#work">See the work</a>
         </div>
-        <p class="helper"><span>On desktop? Open <a href="https://www.instagram.com/wexper_builds/" target="_blank" rel="noopener noreferrer" translate="no">@wexper_builds</a> on Instagram</span><button class="copy-handle" type="button" data-copy-handle aria-label="Copy handle for Instagram handle @wexper_builds">Copy handle</button></p>
       </div>
-      <aside class="diagnostic" aria-labelledby="diagnostic-title">
-        <p class="diagnostic-title" id="diagnostic-title">Mobile Conversion Diagnostic</p>
-        <div class="metric-list">
-          <div class="metric"><span class="metric-label">Mobile Load Speed</span><span><span class="metric-left">4.8s avg</span> <span class="metric-value">0.7s</span></span></div>
-          <div class="metric"><span class="metric-label">Google Maps Proof</span><span><span class="metric-left">Buried</span> <span class="metric-value">Above Fold</span></span></div>
-          <div class="metric"><span class="metric-label">Consultation Path</span><span><span class="metric-left">6 steps</span> <span class="metric-value">3 taps</span></span></div>
-        </div>
-        <p class="diagnostic-foot"><span>Free 60-second Loom teardown</span><span>24h delivery</span></p>
-      </aside>
+      <div class="hero-media">
+        <img class="hero-photo" src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1000&q=80" alt="Minimal clinic interior in natural light" width="1000" height="667" fetchpriority="high">
+      </div>
     </div>
   </section>
 
-  <section class="section" aria-labelledby="problem-title">
+  <section class="strip" aria-label="Clinic software compatibility">
+    <div class="container strip-inner">
+      <p class="mono">Works with your existing clinic stack</p>
+      <div class="strip-links"><span>Pabau</span><span>Cliniko</span><span>Fresha</span><span>Phorest</span><span>Timely</span><span>WhatsApp Business</span></div>
+    </div>
+  </section>
+
+  <section class="section" id="comparison" aria-labelledby="comparison-title">
     <div class="container">
-      <h2 id="problem-title">Paid traffic is expensive. Slow pages waste it.</h2>
-      <div class="problem-grid">
-        <article class="problem-item">
-          <p class="mono">01</p>
-          <h3>Slow mobile load times</h3>
-          <p>Over 70% of aesthetic patients tap through on mobile. Every extra second your page takes to load drops paid clicks before visitors ever see your treatments.</p>
-        </article>
-        <article class="problem-item">
-          <p class="mono">02</p>
-          <h3>Buried clinical trust</h3>
-          <p>Patients choose clinics based on practitioner credentials and verified reviews. Hiding your 4.8-star Google rating at the bottom of the page kills booking confidence.</p>
-        </article>
-        <article class="problem-item">
-          <p class="mono">03</p>
-          <h3>Friction-heavy booking</h3>
-          <p>Forcing mobile visitors through clunky multi-step forms or phone-only inquiries sends ready-to-book patients straight back to Google Maps.</p>
-        </article>
+      <div class="section-head"><h2 id="comparison-title">Where clinic sites lose the booking.</h2></div>
+      <div class="compare">
+        <div class="compare-col">
+          <p class="mono">Typical clinic site</p>
+          <ul><li>Slow on a phone</li><li>Reviews below the fold</li><li>Phone-only enquiries</li><li>No clear next step</li></ul>
+        </div>
+        <div class="compare-col">
+          <p class="mono">Wexper Builds page</p>
+          <ul><li>Fast on a phone</li><li>Credentials up front</li><li>Booking in three taps</li><li>One clear next step</li></ul>
+        </div>
       </div>
     </div>
   </section>
 
   <section class="section" id="work" aria-labelledby="work-title">
     <div class="container">
-      <h2 id="work-title">Built for speed and mobile conversion.</h2>
-      <div class="grid-2">
-        <article class="card">
-          <div class="specimen" role="img" aria-label="Preview of Harrogate Skin and Laser mobile landing page with rating proof and a booking button">
-            <div class="preview">
-              <div class="preview-top"><span class="preview-brand">HARROGATE SKIN &amp; LASER</span><span class="preview-badge">Doctor-Led</span></div>
-              <span class="rating-pill">4.9 Google Rating (142 Reviews)</span>
-              <p class="preview-title">Medical-grade skin &amp; laser consultations.</p>
-              <span class="preview-cta">Book Skin Assessment</span>
-            </div>
-          </div>
-          <h3 style="margin-top:20px">UK Skin &amp; Laser Flagship</h3>
-          <p>Mobile-first consultation landing page structured around ASA-compliant treatment pathways, above-the-fold Google review proof, and 3-tap booking.</p>
-          <div class="card-foot"><span class="mono">Concept / UK Aesthetic Clinic</span><span class="chip">In Production</span></div>
+      <div class="section-head"><h2 id="work-title">Selected work.</h2></div>
+      <div class="work-grid">
+        <article class="work-card">
+          <img src="https://images.unsplash.com/photo-1596755389378-c31d21fd1273?auto=format&fit=crop&w=1000&q=80" alt="Warm stone clinical interior" width="1000" height="665" loading="lazy">
+          <h3>Harrogate Skin and Laser</h3>
+          <p>Consultation landing page for a regional laser clinic. Treatment pathways, practitioner credentials and direct Fresha or Pabau booking.</p>
         </article>
-        <article class="card">
-          <div class="specimen" role="img" aria-label="Preview of MEEVA Cosmetics storefront with product name, four shade swatches, load indicator and add to bag bar">
-            <div class="preview">
-              <div class="preview-top"><span class="preview-brand">MEEVA COSMETICS</span><span class="preview-badge"><span class="mono">0.7s Load</span></span></div>
-              <p class="preview-title">Velvet Skin Tint SPF 30</p>
-              <div class="shade-row" aria-hidden="true"><i class="shade active" style="background:#E8C5B0"></i><i class="shade" style="background:#D4A383"></i><i class="shade" style="background:#A97555"></i><i class="shade" style="background:#6F4733"></i><span class="shade-label">Shade 01 Ivory</span></div>
-              <span class="preview-cta">Add to Bag · Instant Checkout</span>
-            </div>
-          </div>
-          <h3 style="margin-top:20px">MEEVA Cosmetics Storefront</h3>
-          <p>High-speed product landing experience engineered for mobile shoppers with streamlined shade selection and instant cart flow.</p>
-          <div class="card-foot"><span class="mono">Prototype / D2C Beauty</span><button class="chip" type="button" disabled title="Live URL to be added here">Live Preview Soon</button></div>
+        <article class="work-card">
+          <img src="https://images.unsplash.com/photo-1571781926291-c477ebfd024b?auto=format&fit=crop&w=1000&q=80" alt="Editorial beauty product still life" width="1000" height="1498" loading="lazy">
+          <h3>MEEVA Cosmetics</h3>
+          <p>Beauty storefront built for mobile Instagram traffic, with simple shade selection and a short route to checkout.</p>
         </article>
       </div>
     </div>
   </section>
 
-  <section class="section" aria-labelledby="process-title">
+  <section class="section" id="process" aria-labelledby="process-title">
     <div class="container">
-      <h2 id="process-title">From mobile audit to live page in 48 hours.</h2>
-      <div class="step-list">
-        <article class="step">
-          <span class="step-num" aria-hidden="true">01</span>
-          <div><h3>Free 60-Second Video Audit</h3>
-          <p>Send your clinic URL on Instagram. Within 24 hours, you receive a direct, 60-second screen recording showing the exact mobile leaks costing you consultations.</p></div>
-        </article>
-        <article class="step">
-          <span class="step-num" aria-hidden="true">02</span>
-          <div><h3>48-Hour Custom Build</h3>
-          <p>We design and code a fast, tailored treatment landing page built around your clinic branding, practitioner credentials, and Google Maps reviews.</p></div>
-        </article>
-        <article class="step">
-          <span class="step-num" aria-hidden="true">03</span>
-          <div><h3>Direct Launch &amp; Handover</h3>
-          <p>Connected straight to your existing booking system or clinic WhatsApp desk. Clean handover with zero bloated templates or monthly lock-in.</p></div>
-        </article>
+      <div class="section-head"><h2 id="process-title">How it works.</h2></div>
+      <div class="steps">
+        <article class="step"><span class="step-num">01</span><div><h3>Free video audit</h3><p>We record your current site on a phone and send the three changes that would make the biggest difference.</p></div></article>
+        <article class="step"><span class="step-num">02</span><div><h3>Working preview</h3><p>You get a clickable page built around your clinic branding, treatment pathways and Google reviews before any payment.</p></div></article>
+        <article class="step"><span class="step-num">03</span><div><h3>Launch and handover</h3><p>We connect the booking buttons to your existing system and hand over the finished code with no lock-in.</p></div></article>
       </div>
     </div>
   </section>
 
-  <section class="section" aria-labelledby="final-title">
+  <section class="section" id="faq" aria-labelledby="faq-title">
     <div class="container">
-      <div class="final">
-        <div class="final-copy">
-          <h2 id="final-title">Stop losing mobile patients to a slow website.</h2>
-          <p class="lead">Message "AUDIT" to @wexper_builds with your clinic URL. You will receive a custom 60-second mobile teardown within 24 hours.</p>
-        </div>
-        <div class="final-actions">
-          <a class="btn btn-primary" href="https://ig.me/m/wexper_builds" target="_blank" rel="noopener noreferrer">Message @wexper_builds on Instagram</a>
-          <p class="helper"><span>On desktop? Open <a href="https://www.instagram.com/wexper_builds/" target="_blank" rel="noopener noreferrer" translate="no">@wexper_builds</a></span><button class="copy-handle" type="button" data-copy-handle aria-label="Copy handle for Instagram handle @wexper_builds">Copy handle</button></p>
-        </div>
+      <div class="section-head"><h2 id="faq-title">Common questions.</h2></div>
+      <div class="faq-item"><details><summary>Will this work with our booking software?</summary><p>Yes. We connect consultation buttons to your existing booking calendar, enquiry form or WhatsApp desk so your front-desk workflow stays unchanged.</p></details></div>
+      <div class="faq-item"><details><summary>Do we need to replace our entire website?</summary><p>No. Most clinics keep their main site and add a dedicated treatment page for their highest-value services.</p></details></div>
+      <div class="faq-item"><details><summary>How do you handle ASA rules for aesthetics?</summary><p>Pages are built around consultations, practitioner credentials and skin assessments rather than promotional prescription-only medicine claims.</p></details></div>
+      <div class="faq-item"><details><summary>What if we do not have clinic photography?</summary><p>We can use your existing images, optimise them for mobile, or use understated editorial visuals until your next shoot.</p></details></div>
+      <div class="faq-item"><details><summary>How do we know we will like the design?</summary><p>You review a live working preview on your own phone before final handover.</p></details></div>
+    </div>
+  </section>
+
+  <section class="section" id="audit" aria-labelledby="audit-title">
+    <div class="container audit">
+      <div class="audit-copy">
+        <h2 id="audit-title">Request a free audit.</h2>
+        <p>Share your clinic URL and email. We send a short screen recording showing three specific mobile fixes.</p>
+        <p style="margin-top:24px;font-size:14px">Direct alternative: <a href="https://www.instagram.com/wexper_builds/" target="_blank" rel="noopener noreferrer" translate="no">@wexper_builds</a><button class="mini-copy" type="button" data-copy-handle aria-label="Copy handle for Instagram handle @wexper_builds">Copy</button></p>
       </div>
+      <form class="audit-form" action="https://api.web3forms.com/submit" method="POST">
+        <!-- Replace YOUR_ACCESS_KEY_HERE with free key from web3forms.com -->
+        <input type="hidden" name="access_key" value="YOUR_ACCESS_KEY_HERE">
+        <div class="field"><label for="clinic-url">Clinic Website URL</label><input id="clinic-url" name="clinic_url" type="url" placeholder="https://yourclinic.co.uk" required></div>
+        <div class="field"><label for="work-email">Work Email</label><input id="work-email" name="email" type="email" placeholder="name@yourclinic.co.uk" required></div>
+        <div class="field"><label for="focus">Primary Focus (Optional)</label><select id="focus" name="focus"><option>More consultations</option><option>Faster mobile site</option><option>Full clinic refresh</option></select></div>
+        <button class="submit" type="submit">Send my free audit</button>
+        <p class="privacy">Private review only. Clinic details are deleted on request.</p>
+      </form>
     </div>
   </section>
 </main>
 <footer>
   <div class="container footer-inner">
-    <span translate="no">Wexper Builds</span>
-    <span>UK Aesthetic &amp; Clinic Web Studio</span>
+    <div><a class="brand" href="#top" aria-label="Wexper Builds home"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="2" width="8" height="20" fill="#111111"/><rect x="3" y="14" width="18" height="8" fill="#111111"/></svg><span>Wexper Builds</span></a><p style="margin-top:12px">Web studio for UK aesthetic clinics</p></div>
+    <div>Consultation hours: Mon to Fri, 1:00 PM to 5:00 PM GMT</div>
+    <div class="footer-links"><a href="https://www.instagram.com/wexper_builds/" target="_blank" rel="noopener noreferrer" translate="no">Instagram</a><a href="#audit">Request Audit</a><a href="#privacy-note">Privacy Note</a></div>
   </div>
+  <div class="container privacy-note"><details id="privacy-note"><summary>Privacy Note</summary><p>Audit submissions are used only to prepare your review. Clinic details are deleted on request and are never added to mailing lists.</p></details></div>
 </footer>
 <span id="copy-status" class="sr-only" role="status" aria-live="polite"></span>
 <script>
   const status = document.getElementById('copy-status');
   document.querySelectorAll('[data-copy-handle]').forEach(function (btn) {
     btn.addEventListener('click', function () {
-      const idleLabel = 'Copy handle for Instagram handle @wexper_builds';
       navigator.clipboard.writeText('wexper_builds').catch(function () {});
-      btn.textContent = 'Copied';
-      btn.setAttribute('aria-label', 'Copied: Instagram handle copied');
       status.textContent = 'Instagram handle copied';
-      window.setTimeout(function () {
-        btn.textContent = 'Copy handle';
-        btn.setAttribute('aria-label', idleLabel);
-        status.textContent = '';
-      }, 1800);
+      window.setTimeout(function () { status.textContent = ''; }, 1800);
     });
   });
-</script>
-<script>
-  document.documentElement.classList.add('js');
-  if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    const io = new IntersectionObserver((entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) { entry.target.classList.add('is-visible'); io.unobserve(entry.target); }
-      });
-    }, { threshold: 0.12 });
-    document.querySelectorAll('main > section').forEach((section) => io.observe(section));
-  }
 </script>
 </body>
 </html>
