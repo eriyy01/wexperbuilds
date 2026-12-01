@@ -1,5 +1,7 @@
 # BRAND.md - Wexper Builds identity
 
+The full meaning and intent are documented in `IDENTITY.md`.
+
 ## The mark
 
 Two charcoal planes sit apart by a deliberate two-unit reveal. One plane is a tall vertical bar. The other is a lower horizontal bar placed to its right. The space between them is part of the mark, so the form reads as construction rather than a letter.
