@@ -19,7 +19,8 @@
     --text-h3:17px; --text-body:16px; --text-label:11px; --text-small:12px;
     --space-1:4px; --space-2:8px; --space-3:12px; --space-4:16px; --space-6:24px;
     --space-8:32px; --space-10:40px; --space-12:48px; --space-16:64px;
-    --section-y:clamp(80px,8vw,112px); --container:1040px;
+    --section-y:clamp(64px,7vw,96px); --container:1040px;
+    --color-green:#16A34A; --color-hover:#A1A1AA;
     --radius-btn:8px; --radius-card:12px; --radius-chip:999px;
     --nav-h:64px;
   }
@@ -52,15 +53,29 @@
   .js main > section{opacity:0;transform:translateY(10px);transition:opacity 300ms cubic-bezier(0.16,1,0.3,1),transform 300ms cubic-bezier(0.16,1,0.3,1)}
   .js main > section.is-visible{opacity:1;transform:none}
   .section{padding-block:var(--section-y)}
-  .hero{padding-block:clamp(56px,6vw,80px) clamp(64px,7vw,88px)}
-  h1{font-size:var(--text-display);font-weight:600;line-height:1.08;letter-spacing:-.035em;max-width:17ch;margin-top:var(--space-6)}
-  .lead{margin-top:var(--space-6);max-width:60ch;font-size:var(--text-body);line-height:1.6;color:var(--color-body)}
-  .actions{display:flex;flex-wrap:wrap;align-items:center;gap:var(--space-3);margin-top:var(--space-8)}
-  .helper{display:flex;flex-wrap:wrap;align-items:center;gap:var(--space-2);margin-top:var(--space-4);font-size:var(--text-small);color:var(--color-muted);line-height:1.5}
+  .hero{padding-block:64px 80px}
+  .hero-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:48px;align-items:center}
+  .hero-copy{min-width:0}
+  .badge{display:inline-flex;align-items:center;gap:8px;padding:4px 12px;border-radius:999px;background:var(--color-surface);border:1px solid var(--color-border);font-size:12px;color:var(--color-body);margin-bottom:24px}
+  .status-dot{width:6px;height:6px;border-radius:50%;background:var(--color-green);flex:none}
+  h1{font-size:var(--text-display);font-weight:600;line-height:1.08;letter-spacing:-.035em;max-width:17ch;margin-top:0}
+  .lead{margin-top:24px;max-width:54ch;font-size:var(--text-body);line-height:1.6;color:var(--color-body)}
+  .actions{display:flex;flex-wrap:wrap;align-items:center;gap:var(--space-3);margin-top:32px}
+  .helper{display:flex;flex-wrap:wrap;align-items:center;column-gap:8px;row-gap:4px;margin-top:20px;font-size:12px;color:var(--color-muted);line-height:1.5}
   .helper a{text-decoration:underline;text-underline-offset:2px;text-decoration-color:var(--color-border-hover)}
   .helper a:hover{color:var(--color-text)}
-  .copy-handle{min-height:44px;display:inline-flex;align-items:center;padding:0 10px;background:transparent;border:1px solid var(--color-border);border-radius:var(--radius-btn);font-size:var(--text-small);font-weight:500;color:var(--color-body);cursor:pointer;transition:border-color 150ms ease,color 150ms ease}
-  .copy-handle:hover{border-color:var(--color-border-hover);color:var(--color-text)}
+  .copy-handle{min-height:44px;display:inline-flex;align-items:center;padding:2px 8px;background:var(--color-surface);border:1px solid var(--color-border);border-radius:6px;font-size:12px;font-weight:500;color:var(--color-text);cursor:pointer;transition:border-color 150ms ease,color 150ms ease}
+  .copy-handle:hover{border-color:var(--color-hover);color:var(--color-text)}
+  .diagnostic{background:var(--color-surface);border:1px solid var(--color-border);border-radius:12px;padding:24px}
+  .diagnostic-title{font-family:var(--font-mono);font-size:11px;line-height:1.5;letter-spacing:.08em;text-transform:uppercase;color:var(--color-muted)}
+  .metric-list{margin-top:20px;border-top:1px solid var(--color-border)}
+  .metric{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:14px;border-bottom:1px solid var(--color-border)}
+  .metric-label{font-size:14px;font-weight:500;color:var(--color-text)}
+  .metric-left{font-size:12px;color:var(--color-muted)}
+  .metric-value{font-family:var(--font-mono);font-size:13px;font-weight:500;color:var(--color-text);white-space:nowrap}
+  .diagnostic-foot{padding-top:16px;margin-top:16px;border-top:1px solid var(--color-border);display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:12px;color:var(--color-body)}
+  .section-eyebrow{font-family:var(--font-mono);font-size:11px;line-height:1.5;letter-spacing:.08em;text-transform:uppercase;color:var(--color-muted);margin-bottom:12px}
+  .section-eyebrow + h2{margin-top:0}
   h2{font-size:var(--text-h2);font-weight:600;line-height:1.16;letter-spacing:-.025em;max-width:24ch;margin-top:var(--space-4)}
   .section-head{max-width:60ch}
   .grid-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--space-6);margin-top:var(--space-12)}
@@ -70,38 +85,46 @@
   .problem-item p{margin-top:var(--space-3);font-size:15px;line-height:1.6}
   .problem-item > p.mono,.card > p.mono,.card-foot > .mono{font-size:var(--text-label);line-height:1.5;letter-spacing:.08em;color:var(--color-muted)}
   .step-list{margin-top:var(--space-12);border-top:1px solid var(--color-border)}
-  .step{display:grid;grid-template-columns:80px minmax(0,1fr);gap:var(--space-6);padding-block:var(--space-8);border-bottom:1px solid var(--color-border)}
+  .step{display:grid;grid-template-columns:80px minmax(0,1fr);gap:var(--space-6);padding-block:24px;border-bottom:1px solid var(--color-border)}
   .step-num{font-family:var(--font-mono);font-size:24px;font-weight:500;color:var(--color-text);letter-spacing:-.04em;line-height:1}
-  .card{background:var(--color-surface);border:1px solid var(--color-border);border-radius:var(--radius-card);padding:var(--space-6);min-width:0;transition:border-color 150ms ease}
+  .problem-item > p.mono{color:var(--color-text);font-weight:500}
+  .card{display:flex;flex-direction:column;background:var(--color-surface);border:1px solid var(--color-border);border-radius:var(--radius-card);padding:var(--space-6);min-width:0;transition:border-color 150ms ease}
   .card:hover{border-color:var(--color-border-hover)}
   .card h3{font-size:var(--text-h3);font-weight:600;line-height:1.35;letter-spacing:-.015em;margin-top:var(--space-4)}
   .card p{margin-top:var(--space-3);color:var(--color-body);font-size:15px;line-height:1.6}
-  .card-foot{margin-top:var(--space-6);padding-top:var(--space-4);border-top:1px solid var(--color-border);display:flex;align-items:center;justify-content:space-between;gap:var(--space-3);flex-wrap:wrap}
-  .card-foot .mono{text-transform:none;letter-spacing:.04em}
+  .card-foot{margin-top:auto;padding-top:16px;border-top:1px solid var(--color-border);display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+  .card-foot .mono{font-size:11px;letter-spacing:.08em;color:var(--color-muted)}
   .chip{display:inline-flex;align-items:center;min-height:32px;padding:0 10px;border-radius:var(--radius-chip);border:1px solid var(--color-border);font-family:var(--font-mono);font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:var(--color-muted)}
-  .specimen{height:196px;background:var(--color-subtle);border:1px solid var(--color-border);border-radius:var(--radius-btn);padding:14px;display:flex;align-items:flex-end;gap:10px;overflow:hidden}
-  .browser{flex:1;min-width:0;background:#fff;border:1px solid var(--color-border);border-radius:6px;overflow:hidden;box-shadow:none}
-  .browser-bar{height:18px;border-bottom:1px solid var(--color-border);display:flex;align-items:center;gap:3px;padding:0 6px}
-  .browser-bar i{width:4px;height:4px;background:var(--color-border-hover);border-radius:1px;display:block}
-  .browser-body{padding:10px}
-  .mini-brand{font-size:9px;font-weight:700;letter-spacing:-.02em;color:var(--color-text);line-height:1.2}
-  .mini-rating{display:inline-flex;align-items:center;gap:4px;margin-top:7px;border:1px solid var(--color-border);border-radius:var(--radius-chip);padding:2px 5px;font-size:7px;color:var(--color-body)}
-  .mini-rating b{color:#111;font-weight:600}
-  .mini-line{height:3px;background:var(--color-border);border-radius:2px;margin-top:7px;width:78%}
-  .mini-line.short{width:54%}
-  .mini-cta{margin-top:8px;display:inline-flex;align-items:center;justify-content:center;height:15px;padding:0 8px;background:#111;color:#fff;border-radius:3px;font-size:6px;font-weight:600;letter-spacing:.02em}
-  .phone{width:72px;flex:none;background:#fff;border:1px solid var(--color-border);border-radius:8px;padding:8px}
-  .phone .mini-brand{font-size:7px}
-  .phone .mini-rating{font-size:5px;margin-top:5px}
-  .phone .mini-cta{height:13px;font-size:5px;margin-top:6px}
-  .swatches{display:flex;gap:5px;margin-top:8px}
-  .swatches i{width:11px;height:11px;border-radius:50%;display:block;border:1px solid var(--color-border)}
-  .final h2{max-width:20ch}
-  .final .lead{margin-top:var(--space-6)}
-  .final .actions{margin-top:var(--space-8)}
+  .specimen{height:240px;background:var(--color-subtle);border:1px solid var(--color-border);border-radius:8px;overflow:hidden;position:relative;padding:20px 20px 0;display:flex;align-items:flex-end;justify-content:center}
+  .preview{width:88%;background:var(--color-surface);border:1px solid var(--color-border);border-bottom:0;border-radius:12px 12px 0 0;padding:20px}
+  .preview-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}
+  .preview-brand{font-family:var(--font-mono);font-size:10px;font-weight:500;color:var(--color-text);letter-spacing:.06em;line-height:1.4}
+  .preview-badge{display:inline-flex;align-items:center;gap:6px;font-size:10px;color:var(--color-body);white-space:nowrap}
+  .rating-pill{background:var(--color-page);border:1px solid var(--color-border);font-size:11px;padding:4px 10px;border-radius:999px;display:inline-block;margin-bottom:12px;color:var(--color-body)}
+  .preview-title{font-size:16px;font-weight:600;line-height:1.35;color:var(--color-text);margin-bottom:12px}
+  .preview-cta{display:block;width:100%;background:var(--color-text);color:#fff;font-size:12px;font-weight:500;padding:10px 16px;border-radius:6px;text-align:center}
+  .shade-row{display:flex;align-items:center;gap:8px;margin-bottom:16px}
+  .shade{width:14px;height:14px;border-radius:50%;display:block;border:1px solid var(--color-border);flex:none}
+  .shade.active{box-shadow:0 0 0 2px var(--color-text)}
+  .shade-label{font-size:11px;color:var(--color-body);margin-left:4px}
+  .final{display:flex;flex-direction:column;gap:32px;background:var(--color-surface);border:1px solid var(--color-border);border-radius:16px;padding:32px}
+  .final-copy{min-width:0}
+  .final h2{max-width:20ch;margin-top:0}
+  .final .lead{margin-top:16px}
+  .final-actions{display:flex;flex-direction:column;align-items:flex-start;gap:12px;flex:none}
+  .final-actions .helper{margin-top:0}
+  .final .btn{white-space:normal;max-width:100%}
   footer{border-top:1px solid var(--color-border);padding-block:var(--space-8);padding-inline:env(safe-area-inset-left) env(safe-area-inset-right)}
   .footer-inner{display:flex;flex-direction:column;align-items:center;justify-content:space-between;gap:var(--space-4);font-size:var(--text-small);color:var(--color-muted)}
   @media (min-width:640px){.footer-inner{flex-direction:row}}
+  @media (min-width:1024px){
+    .hero-grid{grid-template-columns:repeat(12,minmax(0,1fr));gap:48px}
+    .hero-copy{grid-column:1 / 8}
+    .diagnostic{grid-column:8 / 13}
+    .final{flex-direction:row;align-items:center;justify-content:space-between}
+    .final-copy{max-width:32rem}
+    .final-actions{align-items:flex-end}
+  }
   @media (max-width:767px){
     .grid-2,.problem-grid{grid-template-columns:minmax(0,1fr);gap:var(--space-6);margin-top:var(--space-8)}
     .step{grid-template-columns:48px minmax(0,1fr);gap:var(--space-4);padding-block:var(--space-6)}
@@ -111,7 +134,7 @@
     .actions{flex-direction:column;align-items:stretch}
     .actions .btn{width:100%}
     .card{padding:20px}
-    .specimen{height:180px}
+    .specimen{height:240px}
   }
   @media (prefers-reduced-motion:reduce){
     html{scroll-behavior:auto}
@@ -138,20 +161,26 @@
   /* frame-scoped breakpoint values so the canvas mirrors real viewports */
   .frame:not(.mobile) h1{font-size:56px;line-height:1.08;letter-spacing:-.035em}
   .frame:not(.mobile) h2{font-size:32px}
-  .frame:not(.mobile) .section{padding-block:112px}
-  .frame:not(.mobile) .hero{padding-block:80px 88px}
+  .frame:not(.mobile) .section{padding-block:96px}
+  .frame:not(.mobile) .hero{padding-block:96px}
+  .frame:not(.mobile) .hero-grid{grid-template-columns:repeat(12,minmax(0,1fr));gap:48px}
+  .frame:not(.mobile) .hero-copy{grid-column:1 / 8}
+  .frame:not(.mobile) .diagnostic{grid-column:8 / 13}
+  .frame:not(.mobile) .final{flex-direction:row;align-items:center;justify-content:space-between}
+  .frame:not(.mobile) .final-copy{max-width:32rem}
+  .frame:not(.mobile) .final-actions{align-items:flex-end}
   .frame.mobile h1{font-size:34px;line-height:1.12;letter-spacing:-.03em}
   .frame.mobile .problem-item > p.mono,.frame.mobile .card-foot > .mono{font-size:11px}
   .frame.mobile h2{font-size:28px}
-  .frame.mobile .section{padding-block:80px}
-  .frame.mobile .hero{padding-block:56px 72px}
+  .frame.mobile .section{padding-block:64px}
+  .frame.mobile .hero{padding-block:64px 80px}
   .frame.mobile .grid-2,.frame.mobile .problem-grid{grid-template-columns:minmax(0,1fr);gap:24px;margin-top:32px}
   .frame.mobile .step{grid-template-columns:48px minmax(0,1fr);gap:16px;padding-block:24px}
   .frame.mobile .step-num{font-size:18px}
   .frame.mobile .card{padding:20px}
   .frame.mobile .actions{flex-direction:column;align-items:stretch}
   .frame.mobile .actions .btn{width:100%}
-  .frame.mobile .specimen{height:180px}
+  .frame.mobile .specimen{height:240px}
 </style>
 </head>
 <body>
@@ -199,19 +228,32 @@
 </header>
 <main id="main">
   <section class="hero" id="top" aria-labelledby="hero-title">
-    <div class="container">
-      <h1 id="hero-title">High-converting landing pages for UK aesthetic clinics.</h1>
-      <p class="lead">We turn mobile visitors from Google Maps and Instagram into booked consultations in 48 hours. Fast load speeds, visible clinical proof, zero agency bloat.</p>
-      <div class="actions">
-        <a class="btn btn-primary" href="https://ig.me/m/wexper_builds" target="_blank" rel="noopener noreferrer">DM "AUDIT" for a Free 60s Teardown</a>
-        <a class="btn btn-ghost" href="#work">View Selected Work</a>
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <span class="badge"><i class="status-dot" aria-hidden="true"></i>Accepting 2 UK clinic builds this month</span>
+        <h1 id="hero-title">High-converting landing pages for UK aesthetic clinics.</h1>
+        <p class="lead">We turn mobile visitors from Google Maps and Instagram into booked consultations in 48 hours. Fast load speeds, visible clinical proof, zero agency bloat.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://ig.me/m/wexper_builds" target="_blank" rel="noopener noreferrer">DM "AUDIT" for a Free 60s Teardown</a>
+          <a class="btn btn-ghost" href="#work">View Selected Work</a>
+        </div>
+        <p class="helper"><span>On desktop? Open <a href="https://www.instagram.com/wexper_builds/" target="_blank" rel="noopener noreferrer" translate="no">@wexper_builds</a> on Instagram</span><button class="copy-handle" type="button" data-copy-handle aria-label="Copy handle for Instagram handle @wexper_builds">Copy handle</button></p>
       </div>
-      <p class="helper"><span>On desktop? Open <a href="https://www.instagram.com/wexper_builds/" target="_blank" rel="noopener noreferrer" translate="no">@wexper_builds</a> on Instagram</span><button class="copy-handle" type="button" data-copy-handle aria-label="Copy handle for Instagram handle @wexper_builds">Copy handle</button></p>
+      <aside class="diagnostic" aria-labelledby="diagnostic-title">
+        <p class="diagnostic-title" id="diagnostic-title">Mobile Conversion Diagnostic</p>
+        <div class="metric-list">
+          <div class="metric"><span class="metric-label">Mobile Load Speed</span><span><span class="metric-left">4.8s avg</span> <span class="metric-value">0.7s</span></span></div>
+          <div class="metric"><span class="metric-label">Google Maps Proof</span><span><span class="metric-left">Buried</span> <span class="metric-value">Above Fold</span></span></div>
+          <div class="metric"><span class="metric-label">Consultation Path</span><span><span class="metric-left">6 steps</span> <span class="metric-value">3 taps</span></span></div>
+        </div>
+        <p class="diagnostic-foot"><span>Free 60-second Loom teardown</span><span>24h delivery</span></p>
+      </aside>
     </div>
   </section>
 
   <section class="section" aria-labelledby="problem-title">
     <div class="container">
+      <p class="section-eyebrow">01 / Why clinics lose mobile traffic</p>
       <h2 id="problem-title">Paid traffic is expensive. Slow pages waste it.</h2>
       <div class="problem-grid">
         <article class="problem-item">
@@ -235,53 +277,34 @@
 
   <section class="section" id="work" aria-labelledby="work-title">
     <div class="container">
+      <p class="section-eyebrow">02 / Selected work</p>
       <h2 id="work-title">Built for speed and mobile conversion.</h2>
       <div class="grid-2">
         <article class="card">
-          <div class="specimen" role="img" aria-label="Miniature interface preview of Harrogate Skin and Laser landing page with rating proof and a booking button">
-            <div class="browser">
-              <div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i></div>
-              <div class="browser-body">
-                <div class="mini-brand">HARROGATE SKIN &amp; LASER</div>
-                <span class="mini-rating"><b>4.9</b> Google Rating (142 Reviews)</span>
-                <div class="mini-line" aria-hidden="true"></div>
-                <div class="mini-line short" aria-hidden="true"></div>
-                <div class="mini-cta">Doctor-Led Consultations</div>
-                <div class="mini-cta">Book Skin Assessment</div>
-              </div>
-            </div>
-            <div class="phone" aria-hidden="true">
-              <div class="mini-brand">HS&amp;L</div>
-              <span class="mini-rating"><b>4.9</b> Rating</span>
-              <div class="mini-line" aria-hidden="true"></div>
-              <div class="mini-cta">Book Skin Assessment</div>
+          <div class="specimen" role="img" aria-label="Preview of Harrogate Skin and Laser mobile landing page with rating proof and a booking button">
+            <div class="preview">
+              <div class="preview-top"><span class="preview-brand">HARROGATE SKIN &amp; LASER</span><span class="preview-badge"><i class="status-dot" aria-hidden="true"></i>Doctor-Led</span></div>
+              <span class="rating-pill">4.9 Google Rating (142 Reviews)</span>
+              <p class="preview-title">Medical-grade skin &amp; laser consultations.</p>
+              <span class="preview-cta">Book Skin Assessment</span>
             </div>
           </div>
           <h3 style="margin-top:20px">UK Skin &amp; Laser Flagship</h3>
           <p>Mobile-first consultation landing page structured around ASA-compliant treatment pathways, above-the-fold Google review proof, and 3-tap booking.</p>
-          <div class="card-foot"><span class="mono">Concept build / UK aesthetic clinic</span><span class="chip">In Production / Launching Next</span></div>
+          <div class="card-foot"><span class="mono">Concept / UK Aesthetic Clinic</span><span class="chip">In Production</span></div>
         </article>
         <article class="card">
-          <div class="specimen" role="img" aria-label="Miniature interface preview of MEEVA Cosmetics storefront with product name, three shade swatches, load indicator and add to bag bar">
-            <div class="browser">
-              <div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i></div>
-              <div class="browser-body">
-                <div class="mini-brand">MEEVA COSMETICS</div>
-                <div class="swatches" aria-hidden="true"><i style="background:#C9A18C"></i><i style="background:#B06A57"></i><i style="background:#7C3F35"></i></div>
-                <span class="mono" style="font-size:7px;display:block;margin-top:8px">0.7s Mobile Load</span>
-                <div class="mini-line short" aria-hidden="true"></div>
-                <div class="mini-cta">Add to Bag</div>
-              </div>
-            </div>
-            <div class="phone" aria-hidden="true">
-              <div class="mini-brand">MEEVA</div>
-              <div class="swatches" aria-hidden="true"><i style="background:#C9A18C"></i><i style="background:#B06A57"></i><i style="background:#7C3F35"></i></div>
-              <div class="mini-cta">Add to Bag</div>
+          <div class="specimen" role="img" aria-label="Preview of MEEVA Cosmetics storefront with product name, four shade swatches, load indicator and add to bag bar">
+            <div class="preview">
+              <div class="preview-top"><span class="preview-brand">MEEVA COSMETICS</span><span class="preview-badge"><span class="mono">0.7s Load</span></span></div>
+              <p class="preview-title">Velvet Skin Tint SPF 30</p>
+              <div class="shade-row" aria-hidden="true"><i class="shade active" style="background:#E8C5B0"></i><i class="shade" style="background:#D4A383"></i><i class="shade" style="background:#A97555"></i><i class="shade" style="background:#6F4733"></i><span class="shade-label">Shade 01 Ivory</span></div>
+              <span class="preview-cta">Add to Bag · Instant Checkout</span>
             </div>
           </div>
           <h3 style="margin-top:20px">MEEVA Cosmetics Storefront</h3>
           <p>High-speed product landing experience engineered for mobile shoppers with streamlined shade selection and instant cart flow.</p>
-          <div class="card-foot"><span class="mono">Prototype / D2C beauty</span><button class="chip" type="button" disabled title="Live URL to be added here">Live Preview Soon</button></div>
+          <div class="card-foot"><span class="mono">Prototype / D2C Beauty</span><button class="chip" type="button" disabled title="Live URL to be added here">Live Preview Soon</button></div>
         </article>
       </div>
     </div>
@@ -289,6 +312,7 @@
 
   <section class="section" aria-labelledby="process-title">
     <div class="container">
+      <p class="section-eyebrow">03 / How it works</p>
       <h2 id="process-title">From mobile audit to live page in 48 hours.</h2>
       <div class="step-list">
         <article class="step">
@@ -313,10 +337,14 @@
   <section class="section" aria-labelledby="final-title">
     <div class="container">
       <div class="final">
-        <h2 id="final-title">Stop losing mobile patients to a slow website.</h2>
-        <p class="lead">Message "AUDIT" to @wexper_builds with your clinic URL. You will receive a custom 60-second teardown within 24 hours.</p>
-        <div class="actions"><a class="btn btn-primary" href="https://ig.me/m/wexper_builds" target="_blank" rel="noopener noreferrer">Message @wexper_builds on Instagram</a></div>
-        <p class="helper"><span>On desktop? Open <a href="https://www.instagram.com/wexper_builds/" target="_blank" rel="noopener noreferrer" translate="no">@wexper_builds</a> on Instagram</span><button class="copy-handle" type="button" data-copy-handle aria-label="Copy handle for Instagram handle @wexper_builds">Copy handle</button></p>
+        <div class="final-copy">
+          <h2 id="final-title">Stop losing mobile patients to a slow website.</h2>
+          <p class="lead">Message "AUDIT" to @wexper_builds with your clinic URL. You will receive a custom 60-second mobile teardown within 24 hours.</p>
+        </div>
+        <div class="final-actions">
+          <a class="btn btn-primary" href="https://ig.me/m/wexper_builds" target="_blank" rel="noopener noreferrer">Message @wexper_builds on Instagram</a>
+          <p class="helper"><span>On desktop? Open <a href="https://www.instagram.com/wexper_builds/" target="_blank" rel="noopener noreferrer" translate="no">@wexper_builds</a></span><button class="copy-handle" type="button" data-copy-handle aria-label="Copy handle for Instagram handle @wexper_builds">Copy handle</button></p>
+        </div>
       </div>
     </div>
   </section>
