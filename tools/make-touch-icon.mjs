@@ -3,8 +3,8 @@ import path from 'node:path';
 import zlib from 'node:zlib';
 
 const size = 180;
-const bg = [241, 238, 231, 255];
-const ink = [22, 22, 21, 255];
+const bg = [244, 240, 232, 255];
+const ink = [23, 33, 29, 255];
 const radius = 30;
 const scale = size / 24;
 

@@ -8,7 +8,7 @@ The geometry is exact on a 24 unit grid:
 
 - Plane one: x 3, y 2, width 6, height 20
 - Plane two: x 11, y 14, width 10, height 8
-- Colour: `#161615` on paper `#F1EEE7`
+- Colour: `#17211D` on paper `#F4F0E8`
 
 There are no strokes, gradients, shadows, letters inside the mark, or decorative effects.
 
@@ -27,7 +27,7 @@ The same mark is wired into the site header and footer in `design/frames.html`, 
 
 ## Lockup
 
-The wordmark uses Space Grotesk SemiBold at 15px with tight tracking. The mark sits optically centred against the cap height. On dark surfaces the mark and wordmark switch to paper.
+The wordmark uses Bricolage Grotesque SemiBold at 16px with tight tracking. The mark sits optically centred against the cap height. On dark surfaces the mark and wordmark switch to paper.
 
 ## Clear space
 
@@ -35,9 +35,10 @@ Keep one bar width of open space around the mark on every side. Do not crop, out
 
 ## Colour
 
-- Ink: `#161615`
-- Paper: `#F1EEE7`
-- Surface: `#FCFBF8`
-- Body: `#4A4A45`
-- Hairline: `#D9D4CA`
-- Clay: `#B85C3C`, used only as a precise accent
+- Ink: `#17211D`
+- Paper: `#F4F0E8`
+- Surface: `#FCFAF6`
+- Body: `#4C554E`
+- Hairline: `#D6CEBF`
+- Sage: `#3D5C4F`
+- Clay: `#9A4E30`, used only as a precise accent
