@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wexper Builds / Cut Through Final</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Manrope:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{--paper:#F3E8E1;--surface:#FFFFFF;--ink:#2B2320;--body:#4E453F;--muted:#6B625C;--line:#DCCFC6;--accent:#9A5138}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--body);font:400 16px/1.6 'Manrope',sans-serif;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:1080px;margin:auto;padding:56px 24px 96px}
+  .eyebrow{font:500 12px/1.4 'IBM Plex Mono',monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+  h1{font:600 clamp(36px,5vw,54px)/1.05 'Outfit',sans-serif;letter-spacing:-.045em;color:var(--ink);margin:12px 0 14px}
+  .intro{max-width:70ch;font-size:17px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:18px;margin-top:44px}
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:28px;min-height:340px}
+  .tag{font:500 11px/1.4 'IBM Plex Mono',monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+  h2{font:600 21px/1.15 'Outfit',sans-serif;letter-spacing:-.035em;color:var(--ink);margin:0 0 18px}
+  .stage{min-height:140px;display:flex;align-items:center;justify-content:center;gap:22px;flex-wrap:wrap;padding-bottom:18px;border-bottom:1px solid var(--line)}
+  .lockup{display:flex;align-items:center;gap:12px;margin-top:20px}
+  .lockup span{font:600 17px/1 'Outfit',sans-serif;letter-spacing:-.04em;color:var(--ink)}
+  .dark{background:var(--ink);color:#DCD2D8}
+  .dark h2{color:#F3E8E1}
+  code{display:block;background:var(--paper);border-radius:4px;padding:12px;font:400 12px/1.8 'IBM Plex Mono',monospace;color:var(--ink);white-space:pre-wrap}
+  .note{margin-top:44px;padding:24px;background:#EDE0D8;border-radius:8px;font-size:14px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="eyebrow">Wexper Builds / Final mark</div>
+  <h1>The Cut Through.</h1>
+  <p class="intro">The chosen identity. Two planes, a two-unit reveal, and opposite cuts. Tall plane is the founder. Lower plane is the build. The empty space is the clinic's own room. This is the mark now used on the site, favicon and touch icon.</p>
+
+  <div class="grid">
+
+    <div class="card">
+      <div class="tag">01 / Mark</div><h2>The final geometry</h2>
+      <div class="stage">
+        <svg viewBox="0 0 24 24" width="150" height="150" aria-label="Cut Through mark"><path d="M6 2H9V22H3V6Z" fill="#2B2320"/><path d="M11 14H21V19L17 22H11Z" fill="#2B2320"/></svg>
+        <svg viewBox="0 0 24 24" width="36" height="36" aria-label="Favicon"><rect width="24" height="24" rx="4" fill="#F3E8E1"/><path d="M6 2H9V22H3V6Z" fill="#2B2320"/><path d="M11 14H21V19L17 22H11Z" fill="#2B2320"/></svg>
+      </div>
+      <p>Ink `#2B2320` on blush paper `#F3E8E1`. No frame, no gradient, no effect.</p>
+    </div>
+
+    <div class="card">
+      <div class="tag">02 / Wordmark</div><h2>Horizontal lockup</h2>
+      <div class="stage" style="justify-content:flex-start">
+        <div class="lockup">
+          <svg viewBox="0 0 24 24" width="32" height="32" aria-hidden="true"><path d="M6 2H9V22H3V6Z" fill="#2B2320"/><path d="M11 14H21V19L17 22H11Z" fill="#2B2320"/></svg>
+          <span>Wexper Builds</span>
+        </div>
+      </div>
+      <p>Outfit SemiBold at 16px with -0.04em tracking. Mark 24px, gap 12px.</p>
+    </div>
+
+    <div class="card">
+      <div class="tag">03 / Source</div><h2>Exact paths</h2>
+      <code>&lt;path d="M6 2H9V22H3V6Z" fill="#2B2320"/&gt;
+&lt;path d="M11 14H21V19L17 22H11Z" fill="#2B2320"/&gt;</code>
+      <p>Reveal 2 units. Shared baseline y22. Opposite chamfers face across the gap.</p>
+    </div>
+
+    <div class="card dark">
+      <div class="tag">04 / Reversed</div><h2>Dark companion</h2>
+      <div class="stage">
+        <svg viewBox="0 0 24 24" width="120" height="120" aria-label="Reversed mark"><rect x="1" y="1" width="22" height="22" rx="2" fill="#2B2320"/><path d="M6 2H9V22H3V6Z" fill="#F3E8E1"/><path d="M11 14H21V19L17 22H11Z" fill="#F3E8E1"/></svg>
+      </div>
+      <p>Same geometry, inverted value. For reports and dark surfaces.</p>
+    </div>
+
+  </div>
+
+  <div class="note">Live files: site/index.html, site/favicon.svg, site/apple-touch-icon.png, brand/wexper-builds-mark.svg, brand/wexper-builds-lockup.svg, brand/wexper-builds-favicon.svg. Decision notes: CUT_THROUGH_FINAL.md.</div>
+</div>
+</body>
+</html>
