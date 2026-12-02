@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wexper Builds / Creative Refinement</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Manrope:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{--paper:#F3E8E1;--surface:#FFFFFF;--ink:#2B2320;--body:#4E453F;--muted:#6B625C;--line:#DCCFC6;--accent:#9A5138}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--body);font:400 16px/1.6 'Manrope',sans-serif;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:1100px;margin:auto;padding:56px 24px 96px}
+  .eyebrow{font:500 12px/1.4 'IBM Plex Mono',monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+  h1{font:600 clamp(36px,5vw,54px)/1.05 'Outfit',sans-serif;letter-spacing:-.045em;color:var(--ink);margin:12px 0 14px}
+  .intro{max-width:72ch;font-size:17px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:18px;margin-top:44px}
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:28px;min-height:350px}
+  .tag{font:500 11px/1.4 'IBM Plex Mono',monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+  h2{font:600 21px/1.15 'Outfit',sans-serif;letter-spacing:-.035em;color:var(--ink);margin:0 0 18px}
+  .stage{min-height:150px;display:flex;align-items:center;justify-content:center;gap:26px;flex-wrap:wrap;padding-bottom:18px;border-bottom:1px solid var(--line)}
+  .lockup{display:flex;align-items:center;gap:12px;margin-top:20px}
+  .lockup span{font:600 17px/1 'Outfit',sans-serif;letter-spacing:-.04em;color:var(--ink)}
+  code{display:block;background:var(--paper);border-radius:4px;padding:12px;font:400 12px/1.8 'IBM Plex Mono',monospace;color:var(--ink);white-space:pre-wrap}
+  .dark{background:var(--ink);color:#DCD2D8}
+  .dark h2{color:#F3E8E1}
+  .note{margin-top:44px;padding:24px;background:#EDE0D8;border-radius:8px;font-size:14px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="eyebrow">Wexper Builds / Creative refinement</div>
+  <h1>The Threshold Void.</h1>
+  <p class="intro">A creative refinement of the Cut Through. The two planes, two-unit reveal and opposite cuts stay exactly the same. One small void is held inside the build: the clinic's own room. It is precise, meaningful and still legible at 16px.</p>
+
+  <div class="grid">
+
+    <div class="card">
+      <div class="tag">01 / Original and refinement</div><h2>What changed</h2>
+      <div class="stage">
+        <div>
+          <svg viewBox="0 0 24 24" width="96" height="96" aria-label="Current mark"><path d="M6 2H9V22H3V6Z" fill="#2B2320"/><path d="M11 14H21V19L17 22H11Z" fill="#2B2320"/></svg>
+          <p style="font-size:12px;margin-top:6px">Current</p>
+        </div>
+        <div>
+          <svg viewBox="0 0 24 24" width="96" height="96" aria-label="Refined mark"><path d="M6 2H9V22H3V6Z" fill="#2B2320"/><path d="M11 14H21V19L17 22H11Z" fill="#2B2320"/><rect x="15" y="16" width="4" height="4" fill="#F3E8E1"/></svg>
+          <p style="font-size:12px;margin-top:6px">Refined</p>
+        </div>
+      </div>
+      <p>Only the void is new. The founder, build, reveal and direction stay intact.</p>
+    </div>
+
+    <div class="card">
+      <div class="tag">02 / Geometry</div><h2>Exact paths</h2>
+      <code>&lt;path d="M6 2H9V22H3V6Z" fill="#2B2320"/&gt;
+&lt;path d="M11 14H21V19L17 22H11Z" fill="#2B2320"/&gt;
+&lt;rect x="15" y="16" width="4" height="4" fill="#F3E8E1"/&gt;</code>
+      <p>The void is four units square, held inside the lower plane. At 16px it is about 2.7px, still visible as a deliberate mark.</p>
+    </div>
+
+    <div class="card">
+      <div class="tag">03 / Lockup</div><h2>Horizontal identity</h2>
+      <div class="stage" style="justify-content:flex-start">
+        <div class="lockup">
+          <svg viewBox="0 0 24 24" width="32" height="32" aria-hidden="true"><path d="M6 2H9V22H3V6Z" fill="#2B2320"/><path d="M11 14H21V19L17 22H11Z" fill="#2B2320"/><rect x="15" y="16" width="4" height="4" fill="#F3E8E1"/></svg>
+          <span>Wexper Builds</span>
+        </div>
+      </div>
+      <p>Same wordmark, same gap. The detail appears at every size above 16px.</p>
+    </div>
+
+    <div class="card dark">
+      <div class="tag">04 / Meaning</div><h2>Why the void</h2>
+      <div class="stage">
+        <svg viewBox="0 0 24 24" width="120" height="120" aria-label="Reversed refined mark"><rect x="1" y="1" width="22" height="22" rx="2" fill="#2B2320"/><path d="M6 2H9V22H3V6Z" fill="#F3E8E1"/><path d="M11 14H21V19L17 22H11Z" fill="#F3E8E1"/><rect x="15" y="16" width="4" height="4" fill="#2B2320"/></svg>
+      </div>
+      <p>The studio prepares the structure. The clinic occupies the room. The void makes that idea visible without adding a symbol or icon.</p>
+    </div>
+
+  </div>
+
+  <div class="note">Proposal only. The live site still uses the Cut Through without the void. Files: brand/cut-through-void-mark.svg, cut-through-void-lockup.svg, cut-through-void-favicon.svg. OpenPencil was not attached after the restart and Figma hit its Starter-plan tool limit, so this refinement was drawn as precise local SVG and inspected in the browser.</div>
+</div>
+</body>
+</html>
