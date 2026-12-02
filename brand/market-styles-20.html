@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wexper Builds / 20 Market Styles</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Manrope:wght@400;500;600&family=Sora:wght@500;600;700&family=DM+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Figtree:wght@500;600;700&family=Urbanist:wght@500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;background:#FAF8F4;color:#4A4640;font:400 16px/1.6 'Manrope',sans-serif;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:1240px;margin:auto;padding:56px 24px 96px}
+  .eyebrow{font:500 12px/1.4 'IBM Plex Mono',monospace;letter-spacing:.08em;text-transform:uppercase;color:#7A5C35}
+  h1{font:600 clamp(36px,5vw,54px)/1.05 'Outfit',sans-serif;letter-spacing:-.045em;color:#2B2623;margin:12px 0 14px}
+  .intro{max-width:76ch;font-size:17px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(350px,1fr));gap:18px;margin-top:44px}
+  .card{border:1px solid rgba(0,0,0,.1);border-radius:8px;padding:24px;min-height:560px;display:flex;flex-direction:column}
+  .tag{font:500 11px/1.4 'IBM Plex Mono',monospace;letter-spacing:.08em;text-transform:uppercase;opacity:.85;margin-bottom:12px}
+  h2{font:600 21px/1.15 'Outfit',sans-serif;letter-spacing:-.035em;margin:0 0 14px}
+  .specimen{height:110px;display:flex;align-items:center;justify-content:center;gap:10px;padding:14px;border-radius:6px;margin-bottom:16px;overflow:hidden}
+  .art{display:flex;align-items:flex-end;gap:6px}
+  .art i{display:block;background:currentColor}
+  .swatches{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:16px}
+  .swatch{width:34px;height:34px;border-radius:4px;border:1px solid rgba(0,0,0,.12)}
+  dl{margin:0;display:grid;grid-template-columns:78px 1fr;gap:7px 12px;font-size:12.5px}
+  dt{font:500 10px/1.5 'IBM Plex Mono',monospace;letter-spacing:.06em;text-transform:uppercase;opacity:.72}
+  dd{margin:0}
+  .why{margin-top:auto;padding-top:16px;font-size:12.5px;border-top:1px solid rgba(0,0,0,.1)}
+  .note{margin-top:44px;padding:24px;background:#EFE7DA;border-radius:8px;font-size:14px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="eyebrow">Wexper Builds / 20 market styles</div>
+  <h1>Twenty precise directions.</h1>
+  <p class="intro">Research basis: 2026 moves toward warm tactile neutrals, quiet luxury, digital sage, nature-inspired calm, grid-native systems, typographic confidence and human texture. Aesthetic clinic brands need coherent signal, trust before booking, and mobile-first clarity. Every direction below is sans-only, no serif and no italic, with exact hex values, a graphic device, a type pairing and a specific site application. Contrast on body and accent is AA or better.</p>
+  <div class="grid" id="grid"></div>
+  <div class="note">These are graphic and color directions for the same studio and the same founder-led service. The mark geometry and the blush espresso site stay live until you choose one direction. Accent colors are for dividers, indices and controls only. Gradients, blur, glitch, pixel and mascot directions from the 2026 trend reports were rejected as wrong for this niche and against the project rules.</div>
+</div>
+<script>
+const D=[
+{n:1,name:'Quiet Luxury Atelier',trend:'Quiet Luxury Neutrals',graphic:'Hairline frame, wide margin, brass divider',type:'Outfit 600 / Manrope 400',app:'Hero 76px, body 18px, 0px radius, 1px rule, 112px section pad',why:'Most premium expression of a solo founder with no agency bloat.',bg:'#F5F1E8',ink:'#2B2623',body:'#4E4741',muted:'#6B625A',accent:'#7A5C35',contrast:'Ink 13.3 / Body 8.1 / Accent 5.5',r:0,art:'frame'},
+{n:2,name:'Digital Sage Clinical',trend:'Digital Sage',graphic:'1px grid, 11px mono indices, sage rule',type:'Sora 600 / DM Sans 400',app:'Hero 72px, body 17px, 6px radius, 1px rule, mono labels',why:'Clinical calm with a current-market edge, without medical blue.',bg:'#F4F2EB',ink:'#1E2924',body:'#44534A',muted:'#617068',accent:'#4F6B5B',contrast:'Ink 13.4 / Body 7.3 / Accent 5.2',r:6,art:'grid'},
+{n:3,name:'Blush Stone Boutique',trend:'Muted Blush Luxury',graphic:'Soft 12px cards, copper hairline, layered panels',type:'Outfit 600 / Manrope 400',app:'Hero 68px, body 17px, 12px radius, soft 1px border',why:'The most obvious aesthetic-clinic signal, warm but credible.',bg:'#F3E8E1',ink:'#2B2320',body:'#4E453F',muted:'#6B625C',accent:'#9A5138',contrast:'Ink 12.8 / Body 7.8 / Accent 4.8',r:12,art:'layers'},
+{n:4,name:'Warm Earth Architect',trend:'Warm Earth Revival',graphic:'Architectural L motif, 2px rule, square corners',type:'Space Grotesk 600 / IBM Plex Sans 400',app:'Hero 70px, body 17px, 0px radius, 2px baseline rule',why:'Grounded and structural, reflecting precise build work.',bg:'#EFE7DA',ink:'#2E2622',body:'#51483F',muted:'#6E6358',accent:'#8C5236',contrast:'Ink 12.1 / Body 7.3 / Accent 5.1',r:0,art:'corner'},
+{n:5,name:'Soft Industrial Lab',trend:'Soft Industrial',graphic:'Mono label pills, steel rule, 6px radius',type:'Plus Jakarta Sans 600 / DM Sans 400',app:'Hero 66px, body 16px, 6px radius, 11px mono labels',why:'Precision-led studio feel with one warm human accent.',bg:'#F2F0EC',ink:'#22262B',body:'#4A5055',muted:'#5F676E',accent:'#8E5D46',contrast:'Ink 13.4 / Body 7.2 / Accent 4.8',r:6,art:'pills'},
+{n:6,name:'Bone Ink Precision',trend:'Typographic Confidence',graphic:'Pure wordmark, no icon, 10px mono caption',type:'Outfit 600 / Manrope 400',app:'Hero 76px, body 17px, 0px radius, type-led hero',why:'Quiet confidence. The founder and work carry the whole identity.',bg:'#F7F4EE',ink:'#1B1B19',body:'#4A4642',muted:'#655F58',accent:'#7D6038',contrast:'Ink 15.7 / Body 8.5 / Accent 5.3',r:0,art:'type'},
+{n:7,name:'Sage Paper Editorial',trend:'Botanical Naturalism',graphic:'Split columns, vertical hairline, sage index',type:'Sora 600 / Manrope 400',app:'Hero 64px, body 17px, 4px radius, two-column split',why:'Editorial calm for practitioners and treatment pathways.',bg:'#F1F3EC',ink:'#202B24',body:'#46534A',muted:'#657168',accent:'#526C5D',contrast:'Ink 13.1 / Body 7.2 / Accent 5.1',r:4,art:'split'},
+{n:8,name:'Clay Cream Sensory',trend:'Soft Maximalism',graphic:'Layered paper strips, 8px radius, terracotta rule',type:'Figtree 600 / DM Sans 400',app:'Hero 62px, body 17px, 8px radius, stacked proof cards',why:'Warm and human while staying clinically grounded.',bg:'#F6EDE4',ink:'#33261F',body:'#55463C',muted:'#736554',accent:'#9B5A3A',contrast:'Ink 12.6 / Body 7.8 / Accent 4.6',r:8,art:'layers'},
+{n:9,name:'Oat Charcoal System',trend:'Bento Grid Layouts',graphic:'Modular bento blocks, 4px radius, mono tags',type:'Plus Jakarta Sans 600 / IBM Plex Sans 400',app:'Hero 64px, body 16px, 4px radius, bento proof grid',why:'System-led studio thinking made visible and scalable.',bg:'#F0ECE3',ink:'#2A2A27',body:'#4F4C46',muted:'#68645C',accent:'#795E3C',contrast:'Ink 12.2 / Body 7.3 / Accent 5.1',r:4,art:'bento'},
+{n:10,name:'Alabaster Forest Calm',trend:'New Botanicals',graphic:'Flat line motif, 2px forest rule, open space',type:'Urbanist 600 / Manrope 400',app:'Hero 66px, body 17px, 2px radius, wide whitespace',why:'Nature-led calm without plant imagery or decorative icons.',bg:'#F5F2EA',ink:'#1F2A25',body:'#45524A',muted:'#647168',accent:'#45604E',contrast:'Ink 13.3 / Body 7.3 / Accent 6.2',r:2,art:'lines'},
+{n:11,name:'Porcelain Espresso Refined',trend:'Quiet Luxury Neutrals',graphic:'Framed editorial card, 16px radius, brass hairline',type:'Outfit 600 / DM Sans 400',app:'Hero 68px, body 17px, 16px radius, single CTA card',why:'Boutique refinement with a warm, non-cold neutral base.',bg:'#F8F5F0',ink:'#2C2420',body:'#50473F',muted:'#6D645C',accent:'#8F6144',contrast:'Ink 14.0 / Body 8.3 / Accent 4.9',r:16,art:'frame'},
+{n:12,name:'Limestone Slate Clinical',trend:'Clinical Precision',graphic:'Data rows, 1px rules, mono values',type:'Sora 600 / IBM Plex Mono 400',app:'Hero 64px, body 16px, 4px radius, table proof rows',why:'Trust through measurable clarity rather than decoration.',bg:'#F2EFE8',ink:'#262B2E',body:'#4A5256',muted:'#5E676D',accent:'#55656D',contrast:'Ink 12.5 / Body 6.9 / Muted 5.0 / Accent 5.3',r:4,art:'rows'},
+{n:13,name:'Sandstone Copper Heritage',trend:'History Reimagined',graphic:'Archival numbering, 2px accent rule, square edges',type:'Space Grotesk 600 / Manrope 400',app:'Hero 66px, body 17px, 0px radius, numbered chapters',why:'Craft and permanence for a studio building lasting pages.',bg:'#F4EBDD',ink:'#30271F',body:'#554A3F',muted:'#736655',accent:'#8C5534',contrast:'Ink 12.4 / Body 7.3 / Accent 5.1',r:0,art:'numbers'},
+{n:14,name:'Pearl Sage Botanical',trend:'Botanical Naturalism',graphic:'Paper-tone blocks, sage index, 1px rule',type:'Figtree 600 / DM Sans 400',app:'Hero 64px, body 17px, 6px radius, tonal image frames',why:'Soft natural signal that still reads as professional care.',bg:'#F5F3EE',ink:'#25302A',body:'#48554C',muted:'#5E6A61',accent:'#5A705F',contrast:'Ink 12.3 / Body 7.1 / Muted 5.1 / Accent 4.8',r:6,art:'blocks'},
+{n:15,name:'Cashmere Taupe Warm',trend:'Warm Tactile Neutrals',graphic:'Soft layered rectangles, 10px radius, taupe rule',type:'Urbanist 600 / Manrope 400',app:'Hero 62px, body 17px, 10px radius, layered cards',why:'Human warmth close to clinic interiors and skin tones.',bg:'#F1EDE6',ink:'#332D28',body:'#544C44',muted:'#72695F',accent:'#7A6148',contrast:'Ink 11.6 / Body 7.2 / Accent 5.0',r:10,art:'layers'},
+{n:16,name:'Frost Grey Medical',trend:'Cool Clinical Calm',graphic:'Cool grid, 6px radius, steel mono values',type:'Plus Jakarta Sans 600 / IBM Plex Sans 400',app:'Hero 64px, body 16px, 6px radius, clinical data strip',why:'Clean trust signal for laser and skin-led clinics.',bg:'#F3F4F2',ink:'#1F2528',body:'#475055',muted:'#667077',accent:'#4E6C73',contrast:'Ink 14.1 / Body 7.5 / Accent 5.1',r:6,art:'grid'},
+{n:17,name:'Ivory Olive Natural',trend:'Nature-Inspired Design',graphic:'Material blocks, 0px radius, olive baseline',type:'Outfit 600 / DM Sans 400',app:'Hero 66px, body 17px, 0px radius, material proof panels',why:'Grounded and honest, matching a precision-led founder.',bg:'#F6F3E9',ink:'#232A1F',body:'#49513F',muted:'#68705E',accent:'#61734B',contrast:'Ink 13.3 / Body 7.5 / Accent 4.7',r:0,art:'blocks'},
+{n:18,name:'Rosewood Cream Sensory',trend:'Muted Blush Luxury',graphic:'Duotone panels, 12px radius, rosewood rule',type:'Figtree 600 / Manrope 400',app:'Hero 62px, body 17px, 12px radius, warm split hero',why:'Sensory warmth for aesthetic patients without softness.',bg:'#F7EEE9',ink:'#2E2323',body:'#554543',muted:'#756460',accent:'#9C5B5B',contrast:'Ink 13.3 / Body 7.9 / Accent 4.5',r:12,art:'split'},
+{n:19,name:'Graphite Linen Utility',trend:'Utilitarian Design',graphic:'Mono caps, 0px radius, wayfinding clarity',type:'IBM Plex Sans 600 / IBM Plex Mono 400',app:'Hero 64px, body 16px, 0px radius, label-led layout',why:'Function first, mirroring a no-bloat build process.',bg:'#F4F1EB',ink:'#202124',body:'#4C4B4E',muted:'#6B696D',accent:'#6B6559',contrast:'Ink 14.3 / Body 7.7 / Accent 5.1',r:0,art:'labels'},
+{n:20,name:'Peat Cream Grounded',trend:'Earth Revival',graphic:'Stacked earth blocks, 4px radius, peat rule',type:'Sora 600 / DM Sans 400',app:'Hero 64px, body 17px, 4px radius, stacked proof cards',why:'Warm, grounded and specific, away from generic SaaS palettes.',bg:'#F5F0E7',ink:'#2A251E',body:'#514940',muted:'#706759',accent:'#7E5B3E',contrast:'Ink 13.4 / Body 7.8 / Accent 5.4',r:4,art:'stack'}
+];
+function art(d){
+  const a=d.accent,bg=d.bg,ink=d.ink,r=d.r+'px';
+  const box=(w,h,c)=>`<i style="width:${w}px;height:${h}px;background:${c};border-radius:${r}"></i>`;
+  const map={
+    frame:`<div class="art" style="padding:8px;border:1px solid ${a};border-radius:${r}">${box(24,56,ink)}${box(32,24,a)}</div>`,
+    grid:`<div class="art" style="gap:4px">${box(12,56,ink)}${box(12,36,a)}${box(12,24,ink)}</div>`,
+    layers:`<div class="art" style="align-items:center">${box(20,52,ink)}${box(28,40,a)}${box(36,28,ink)}</div>`,
+    corner:`<div class="art" style="gap:0">${box(14,60,ink)}${box(48,14,a)}</div>`,
+    pills:`<div class="art" style="align-items:center;gap:6px">${box(24,18,a)}${box(24,18,ink)}</div>`,
+    type:`<div class="art" style="align-items:center;font:600 16px Outfit,sans-serif;color:${ink}">Wexper Builds</div>`,
+    split:`<div class="art" style="gap:0">${box(24,60,ink)}<div style="width:1px;height:60px;background:${a}"></div>${box(32,44,a)}</div>`,
+    bento:`<div class="art" style="flex-wrap:wrap;width:78px">${box(36,28,ink)}${box(36,28,a)}${box(24,20,a)}${box(48,20,ink)}</div>`,
+    lines:`<div class="art" style="gap:6px;align-items:center">${box(48,2,ink)}${box(36,2,a)}${box(24,2,ink)}</div>`,
+    rows:`<div class="art" style="flex-direction:column;gap:6px;align-items:flex-start">${box(64,6,ink)}${box(48,6,a)}${box(56,6,ink)}</div>`,
+    numbers:`<div class="art" style="align-items:center;font:600 18px 'Space Grotesk',sans-serif;color:${ink}">01 / 03</div>`,
+    blocks:`<div class="art" style="flex-wrap:wrap;width:72px">${box(32,32,ink)}${box(32,32,a)}</div>`,
+    labels:`<div class="art" style="align-items:center;font:500 11px 'IBM Plex Mono',monospace;color:${ink};letter-spacing:1px">LABEL / VALUE</div>`,
+    stack:`<div class="art" style="flex-direction:column;gap:4px;align-items:flex-start">${box(64,12,ink)}${box(48,12,a)}${box(32,12,ink)}</div>`
+  };
+  return map[d.art]||map.frame;
+}
+const grid=document.getElementById('grid');
+grid.innerHTML=D.map(d=>`<div class="card" style="background:${d.bg};color:${d.body}">
+  <div class="tag" style="color:${d.accent}">${String(d.n).padStart(2,'0')} / ${d.trend}</div>
+  <h2 style="color:${d.ink}">${d.name}</h2>
+  <div class="specimen" style="background:${d.bg};border:1px solid ${d.muted}55;color:${d.ink}">${art(d)}</div>
+  <div class="swatches"><div class="swatch" style="background:${d.bg}"></div><div class="swatch" style="background:${d.ink}"></div><div class="swatch" style="background:${d.body}"></div><div class="swatch" style="background:${d.accent}"></div></div>
+  <dl>
+    <dt>Graphic</dt><dd>${d.graphic}</dd>
+    <dt>Type</dt><dd>${d.type}</dd>
+    <dt>Colors</dt><dd>Paper ${d.bg} / Ink ${d.ink} / Body ${d.body} / Accent ${d.accent}</dd>
+    <dt>Site</dt><dd>${d.app}</dd>
+    <dt>Contrast</dt><dd>${d.contrast}</dd>
+  </dl>
+  <div class="why" style="color:${d.body}">${d.why}</div>
+</div>`).join('');
+</script>
+</body>
+</html>
