@@ -4,9 +4,9 @@ The full meaning is documented in `IDENTITY.md`. This is the chosen final mark: 
 
 ## The mark
 
-Two charcoal planes on a 24 unit grid with a three-unit reveal and matched 4x4 diagonal cuts on opposite corners. Both planes are eight units wide, so the two ideas carry equal weight. No frame, no letter pair, no gradient or effect.
+Two charcoal planes on a 24 unit grid with a four-unit reveal and matched 4x4 diagonal cuts on opposite corners. The geometry runs on a strict 4-8-4-8 module: 4 unit cut, 8 unit tall plane, 4 unit reveal, 8 unit lower plane. Both planes carry equal weight. No frame, no letter pair, no gradient or effect.
 
-- Tall plane: `M7 2H11V22H3V6Z`
+- Tall plane: `M6 2H10V22H2V6Z`
 - Lower plane: `M14 14H22V18L18 22H14Z`
 - Ink: `#2B2320`
 - Paper: `#F3E8E1`
