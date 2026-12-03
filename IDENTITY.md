@@ -4,10 +4,12 @@
 
 Two planes on a 24 unit grid. No frame, no letter pair, no effect.
 
-- Tall plane: `M6 2H9V22H3V6Z`
-- Lower plane: `M11 14H21V19L17 22H11Z`
-- Reveal: 2 units
+- Tall plane: `M7 2H11V22H3V6Z`
+- Lower plane: `M14 14H22V18L18 22H14Z`
+- Reveal: 3 units
 - Shared baseline: y 22
+- Cuts: matched 4x4 on opposite corners
+- Width: both planes 8 units
 - Ink: `#2B2320`
 - Paper: `#F3E8E1`
 
@@ -17,7 +19,7 @@ Two planes on a 24 unit grid. No frame, no letter pair, no effect.
 
 **Lower plane, the build.** A grounded form on the same baseline. The clipped lower corner is the moment the work is released.
 
-**Two-unit reveal, the clinic.** The space is deliberately empty. The studio prepares the structure, then steps back so the practitioner, credentials and booking route lead.
+**Three-unit reveal, the clinic.** The space is deliberately empty. The studio prepares the structure, then steps back so the practitioner, credentials and booking route lead.
 
 **Opposite cuts, direction.** The cuts face across the reveal and imply movement from discovery to launch without an arrow.
 

@@ -1,0 +1,31 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Image Review</title>
+<style>
+body{background:#222;color:#fff;font:12px system-ui;margin:0;padding:16px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+figure{margin:0;background:#111}
+img{width:100%;height:220px;object-fit:cover;display:block}
+figcaption{padding:6px;font:11px monospace;color:#bbb;word-break:break-all}
+</style></head><body>
+<div class="grid" id="grid"></div>
+<script>
+const ids=[
+'photo-1616394584738-fc6e612e71b9',
+'photo-1556228720-195a672e8a03',
+'photo-1601049541289-9b1b7bbbfe19',
+'photo-1512290923902-8a9f81dc236c',
+'photo-1487412947147-5cebf100ffc2',
+'photo-1612817288484-6f916006741a',
+'photo-1599305090598-fe179d501227',
+'photo-1570172619644-dfd03ed5d881',
+'photo-1515372039744-b8f02a3ae446',
+'photo-1544161515-4ab6ce6db874',
+'photo-1600334129128-685c5582fd35',
+'photo-1552693673-1bf958298935',
+'photo-1620916566398-39f1143ab7be',
+'photo-1556228578-0d85b1a4d571',
+'photo-1522335789203-aabd1fc54bc9',
+'photo-1571781926291-c477ebfd024b'
+];
+document.getElementById('grid').innerHTML=ids.map(id=>`<figure><img loading="lazy" src="https://images.unsplash.com/${id}?auto=format&fit=crop&w=700&q=70"><figcaption>${id}</figcaption></figure>`).join('');
+</script></body></html>

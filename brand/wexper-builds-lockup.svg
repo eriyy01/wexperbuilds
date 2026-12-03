@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 232 32" role="img" aria-label="Wexper Builds">
-  <path d="M6 4H9V24H3V8Z" fill="#2B2320"/>
-  <path d="M11 16H21V21L17 24H11Z" fill="#2B2320"/>
+  <path d="M7 4H11V24H3V8Z" fill="#2B2320"/>
+  <path d="M14 16H22V20L18 24H14Z" fill="#2B2320"/>
   <text x="34" y="21" fill="#2B2320" font-family="Outfit, Manrope, Arial, sans-serif" font-size="16" font-weight="600" letter-spacing="-0.5">Wexper Builds</text>
 </svg>

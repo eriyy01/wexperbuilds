@@ -1,0 +1,73 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Mark refinement</title>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#F3E8E1;--ink:#2B2320;--line:#DCCFC6;--accent:#9A5138}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:400 14px/1.5 'Outfit',sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1100px;margin:auto;padding:48px 24px 80px}
+h1{font:600 34px/1.05 'Outfit',sans-serif;letter-spacing:-.045em;margin:0 0 8px}
+.intro{max-width:70ch;color:#4E453F;margin:0 0 36px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:16px}
+.card{background:#fff;border:1px solid var(--line);border-radius:8px;padding:22px;min-height:300px}
+.tag{font:500 11px/1 monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:4px}
+h2{font:600 18px/1.15 'Outfit',sans-serif;letter-spacing:-.03em;margin:0 0 16px}
+.stage{display:flex;align-items:flex-end;justify-content:center;gap:18px;min-height:150px;padding:14px 0 18px;border-bottom:1px solid var(--line)}
+.sizes{display:flex;align-items:flex-end;gap:14px}
+code{display:block;font:400 11px/1.7 monospace;color:#4E453F;margin-top:12px;white-space:pre-wrap}
+.nav{margin-top:14px;height:40px;background:rgba(244,240,232,.94);border:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 12px}
+.nav .b{display:flex;align-items:center;gap:7px;font:600 11px 'Outfit',sans-serif;letter-spacing:-.04em}
+.nav .cta{font:500 9px 'Outfit',sans-serif;background:var(--ink);color:#fff;padding:6px 9px;border-radius:4px}
+</style></head><body><div class="wrap">
+<h1>Cut Through, refinement study</h1>
+<p class="intro">Same concept in every option: two planes, shared baseline, a clear reveal and opposite cuts. Only the geometry changes. Goal is equal cut angles, a steadier reveal and better reading at 24px.</p>
+<div class="grid">
+
+<div class="card">
+  <div class="tag">00 / Current</div><h2>As shipped</h2>
+  <div class="stage"><div class="sizes">
+    <svg viewBox="0 0 24 24" width="130" height="130"><path d="M6 2H9V22H3V6Z" fill="#2B2320"/><path d="M11 14H21V19L17 22H11Z" fill="#2B2320"/></svg>
+    <svg viewBox="0 0 24 24" width="24" height="24"><path d="M6 2H9V22H3V6Z" fill="#2B2320"/><path d="M11 14H21V19L17 22H11Z" fill="#2B2320"/></svg>
+  </div></div>
+  <code>M6 2H9V22H3V6Z
+M11 14H21V19L17 22H11Z
+reveal 2 / cuts 3x4 and 4x3</code>
+  <div class="nav"><div class="b"><svg viewBox="0 0 24 24" width="18" height="18"><path d="M6 2H9V22H3V6Z" fill="#2B2320"/><path d="M11 14H21V19L17 22H11Z" fill="#2B2320"/></svg>Wexper Builds</div><div class="cta">Request Audit</div></div>
+</div>
+
+<div class="card">
+  <div class="tag">01 / Equal cuts</div><h2>Matched 3x3 chamfers</h2>
+  <div class="stage"><div class="sizes">
+    <svg viewBox="0 0 24 24" width="130" height="130"><path d="M6 2H9V22H3V5Z" fill="#2B2320"/><path d="M12 14H20V19L17 22H12Z" fill="#2B2320"/></svg>
+    <svg viewBox="0 0 24 24" width="24" height="24"><path d="M6 2H9V22H3V5Z" fill="#2B2320"/><path d="M12 14H20V19L17 22H12Z" fill="#2B2320"/></svg>
+  </div></div>
+  <code>M6 2H9V22H3V5Z
+M12 14H20V19L17 22H12Z
+reveal 3 / cuts both 3x3</code>
+  <div class="nav"><div class="b"><svg viewBox="0 0 24 24" width="18" height="18"><path d="M6 2H9V22H3V5Z" fill="#2B2320"/><path d="M12 14H20V19L17 22H12Z" fill="#2B2320"/></svg>Wexper Builds</div><div class="cta">Request Audit</div></div>
+</div>
+
+<div class="card">
+  <div class="tag">02 / Steady</div><h2>Wider bars, 3-unit reveal</h2>
+  <div class="stage"><div class="sizes">
+    <svg viewBox="0 0 24 24" width="130" height="130"><path d="M7 2H11V22H3V6Z" fill="#2B2320"/><path d="M14 14H22V18L18 22H14Z" fill="#2B2320"/></svg>
+    <svg viewBox="0 0 24 24" width="24" height="24"><path d="M7 2H11V22H3V6Z" fill="#2B2320"/><path d="M14 14H22V18L18 22H14Z" fill="#2B2320"/></svg>
+  </div></div>
+  <code>M7 2H11V22H3V6Z
+M14 14H22V18L18 22H14Z
+reveal 3 / cuts both 4x4</code>
+  <div class="nav"><div class="b"><svg viewBox="0 0 24 24" width="18" height="18"><path d="M7 2H11V22H3V6Z" fill="#2B2320"/><path d="M14 14H22V18L18 22H14Z" fill="#2B2320"/></svg>Wexper Builds</div><div class="cta">Request Audit</div></div>
+</div>
+
+<div class="card">
+  <div class="tag">03 / Tight</div><h2>Compact, heavier cuts</h2>
+  <div class="stage"><div class="sizes">
+    <svg viewBox="0 0 24 24" width="130" height="130"><path d="M7 2H10V22H3V5Z" fill="#2B2320"/><path d="M13 14H21V18L17 22H13Z" fill="#2B2320"/></svg>
+    <svg viewBox="0 0 24 24" width="24" height="24"><path d="M7 2H10V22H3V5Z" fill="#2B2320"/><path d="M13 14H21V18L17 22H13Z" fill="#2B2320"/></svg>
+  </div></div>
+  <code>M7 2H10V22H3V5Z
+M13 14H21V18L17 22H13Z
+reveal 3 / cuts 4x3 and 4x4</code>
+  <div class="nav"><div class="b"><svg viewBox="0 0 24 24" width="18" height="18"><path d="M7 2H10V22H3V5Z" fill="#2B2320"/><path d="M13 14H21V18L17 22H13Z" fill="#2B2320"/></svg>Wexper Builds</div><div class="cta">Request Audit</div></div>
+</div>
+
+</div></div></body></html>
